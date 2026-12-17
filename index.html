@@ -566,64 +566,11 @@
             </div>
         </section>
 
-        <!-- Interactive Developer Terminal (Preserved Functionality) -->
-        <section id="terminal-section">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">06 · Interactive Console</span>
-                    <h2 class="section-title">Developer CLI</h2>
-                    <p class="section-subtitle">
-                        Quickly inspect my profile, skills, projects, research, and contact info via terminal commands.
-                    </p>
-                </div>
-
-                <div class="terminal-window reveal">
-                    <div class="terminal-header">
-                        <div class="terminal-dots">
-                            <span class="dot dot-red"></span>
-                            <span class="dot dot-yellow"></span>
-                            <span class="dot dot-green"></span>
-                        </div>
-                        <div>guest@udhaya-dev: ~</div>
-                        <button onclick="runPillCommand('clear')"
-                            style="background:none;border:none;color:#94a3b8;cursor:pointer;font-family:inherit;font-size:0.75rem;">
-                            [clear]
-                        </button>
-                    </div>
-
-                    <div class="terminal-interactive-body" id="terminal-interactive-body">
-                        <div class="terminal-history" id="terminal-history">
-                            <div class="terminal-output-line system">
-                                Type <span style="color:#a78bfa;cursor:pointer;" onclick="runPillCommand('help')">'help'</span>
-                                or click a quick command below.
-                            </div>
-                        </div>
-                        <div class="terminal-input-row">
-                            <span class="terminal-prompt-label">guest@udhaya-dev:~$</span>
-                            <input type="text" class="terminal-input" id="terminal-input"
-                                placeholder="whoami, skills, projects, research, certs, contact..."
-                                autocomplete="off" spellcheck="false">
-                        </div>
-                    </div>
-
-                    <div class="terminal-pills-bar">
-                        <button class="terminal-pill-btn" data-cmd="help">help</button>
-                        <button class="terminal-pill-btn" data-cmd="whoami">whoami</button>
-                        <button class="terminal-pill-btn" data-cmd="skills">skills</button>
-                        <button class="terminal-pill-btn" data-cmd="projects">projects</button>
-                        <button class="terminal-pill-btn" data-cmd="research">research</button>
-                        <button class="terminal-pill-btn" data-cmd="certs">certs</button>
-                        <button class="terminal-pill-btn" data-cmd="contact">contact</button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Contact -->
         <section id="contact">
             <div class="container">
                 <div class="section-header reveal">
-                    <span class="section-eyebrow">07 · Contact</span>
+                    <span class="section-eyebrow">06 · Contact</span>
                     <h2 class="section-title">Let&rsquo;s Build Something Together</h2>
                     <p class="section-subtitle">
                         Open to software engineering internships, collaborative projects, and technical discussions.
@@ -756,7 +703,6 @@
     </footer>
 
     <script src="js/main.js"></script>
-    <script src="js/terminal.js"></script>
 </body>
 
 </html>
