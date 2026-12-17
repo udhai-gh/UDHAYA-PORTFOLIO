@@ -1,53 +1,11 @@
 /**
- * Udhayakrishna D — Main Portfolio Scripts
- * Theme Management, Typing Animation, Navigation, Certificate Modal, Toasts & Contact
+ * Udhayakrishna D — Portfolio Core Scripts
+ * Light/Dark Mode, Navigation, Certificate Modal, Clipboard, Toasts & Scroll Reveal
  */
 
-// 1. Theme Accent Switcher Management
-const THEMES = ['cyan', 'violet', 'emerald', 'indigo'];
-const DEFAULT_THEME = 'cyan';
-
-window.setThemeAccent = function(themeName) {
-    if (!THEMES.includes(themeName)) themeName = DEFAULT_THEME;
-    
-    document.documentElement.setAttribute('data-theme', themeName);
-    localStorage.setItem('udhaya-portfolio-theme', themeName);
-
-    // Update active state on dropdown buttons
-    document.querySelectorAll('.theme-option').forEach(btn => {
-        if (btn.getAttribute('data-theme') === themeName) {
-            btn.classList.add('active');
-        } else {
-            btn.classList.remove('active');
-        }
-    });
-
-    // Update theme indicator dot in navbar
-    const indicator = document.getElementById('current-theme-indicator');
-    if (indicator) {
-        indicator.className = `theme-indicator dot-${themeName}`;
-    }
-
-    const themeLabel = document.getElementById('current-theme-label');
-    if (themeLabel) {
-        const names = {
-            cyan: 'Cyan',
-            violet: 'Violet',
-            emerald: 'Emerald',
-            indigo: 'Indigo'
-        };
-        themeLabel.textContent = names[themeName] || 'Cyan';
-    }
-};
-
-// Initialize Theme from localStorage or Default
-const savedTheme = localStorage.getItem('udhaya-portfolio-theme') || DEFAULT_THEME;
-window.setThemeAccent(savedTheme);
-
-// 1b. Light / Dark Mode Management
 const DEFAULT_MODE = 'dark';
 
-window.setColorMode = function(mode) {
+window.setColorMode = function (mode) {
     const validMode = mode === 'light' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-mode', validMode);
     localStorage.setItem('udhaya-portfolio-mode', validMode);
@@ -58,87 +16,21 @@ window.setColorMode = function(mode) {
     }
 };
 
-const savedMode = localStorage.getItem('udhaya-portfolio-mode') || DEFAULT_MODE;
-window.setColorMode(savedMode);
+window.setColorMode(localStorage.getItem('udhaya-portfolio-mode') || DEFAULT_MODE);
 
 document.addEventListener('DOMContentLoaded', () => {
+    // 1. Light / Dark Mode Toggle
     const modeToggleBtn = document.getElementById('mode-toggle-btn');
     if (modeToggleBtn) {
         modeToggleBtn.addEventListener('click', () => {
             const current = document.documentElement.getAttribute('data-mode') || 'dark';
             const next = current === 'dark' ? 'light' : 'dark';
             window.setColorMode(next);
-            showToast(`Switched to ${next.toUpperCase()} mode`, next === 'light' ? 'fa-sun' : 'fa-moon');
-        });
-    }
-    // Dropdown toggle
-    const themeBtn = document.getElementById('theme-toggle-btn');
-    const themeDropdown = document.getElementById('theme-dropdown');
-
-    if (themeBtn && themeDropdown) {
-        themeBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            themeDropdown.classList.toggle('show');
-        });
-
-        document.addEventListener('click', (e) => {
-            if (!themeDropdown.contains(e.target) && e.target !== themeBtn) {
-                themeDropdown.classList.remove('show');
-            }
-        });
-
-        document.querySelectorAll('.theme-option').forEach(opt => {
-            opt.addEventListener('click', () => {
-                const selected = opt.getAttribute('data-theme');
-                window.setThemeAccent(selected);
-                themeDropdown.classList.remove('show');
-                showToast(`Accent theme switched to ${selected.toUpperCase()}`, 'fa-palette');
-            });
+            showToast(`Switched to ${next} mode`, next === 'light' ? 'fa-sun' : 'fa-moon');
         });
     }
 
-    // 2. Typing Animation in Hero
-    const heroTyping = document.getElementById('hero-typing-text');
-    if (heroTyping) {
-        const phrases = [
-            "B.Tech Information Technology Student",
-            "Aspiring Software Developer",
-            "DSA & Full Stack Enthusiast",
-            "Karpagam College of Engineering"
-        ];
-        let pIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-
-        function type() {
-            const currentPhrase = phrases[pIndex];
-
-            if (isDeleting) {
-                heroTyping.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-            } else {
-                heroTyping.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-            }
-
-            let speed = isDeleting ? 40 : 80;
-
-            if (!isDeleting && charIndex === currentPhrase.length) {
-                speed = 2200; // Pause when word complete
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                pIndex = (pIndex + 1) % phrases.length;
-                speed = 500;
-            }
-
-            setTimeout(type, speed);
-        }
-
-        setTimeout(type, 800);
-    }
-
-    // 3. Navbar & Scroll Progress
+    // 2. Navbar, Scroll Progress & Back-to-Top
     const navbar = document.getElementById('main-navbar');
     const scrollProgress = document.getElementById('scroll-progress');
     const backToTop = document.getElementById('back-to-top');
@@ -148,44 +40,28 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => {
         const scrollY = window.pageYOffset || document.documentElement.scrollTop;
 
-        // Navbar scrolled class
-        if (scrollY > 40) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
+        if (navbar) {
+            navbar.classList.toggle('scrolled', scrollY > 36);
         }
 
-        // Scroll Progress Bar
         const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
         if (docHeight > 0 && scrollProgress) {
-            const percent = (scrollY / docHeight) * 100;
-            scrollProgress.style.width = percent + '%';
+            scrollProgress.style.width = `${(scrollY / docHeight) * 100}%`;
         }
 
-        // Back to top visibility
         if (backToTop) {
-            if (scrollY > 500) {
-                backToTop.classList.add('visible');
-            } else {
-                backToTop.classList.remove('visible');
-            }
+            backToTop.classList.toggle('visible', scrollY > 480);
         }
 
-        // Active link highlighting
-        let currentSectionId = '';
+        let currentId = '';
         sections.forEach(section => {
-            const sectionTop = section.offsetTop - 140;
-            const sectionHeight = section.offsetHeight;
-            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-                currentSectionId = section.getAttribute('id');
+            if (scrollY >= section.offsetTop - 150) {
+                currentId = section.getAttribute('id');
             }
         });
 
         navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${currentSectionId}`) {
-                link.classList.add('active');
-            }
+            link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
         });
     });
 
@@ -195,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Mobile Navigation Drawer
+    // 3. Mobile Navigation Drawer
     const navToggle = document.getElementById('nav-toggle');
     const navMenu = document.getElementById('nav-menu');
 
@@ -203,14 +79,11 @@ document.addEventListener('DOMContentLoaded', () => {
         navToggle.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             const icon = navToggle.querySelector('i');
-            if (navMenu.classList.contains('active')) {
-                icon.className = 'fas fa-times';
-            } else {
-                icon.className = 'fas fa-bars';
+            if (icon) {
+                icon.className = navMenu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
             }
         });
 
-        // Close mobile menu on link click
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('active');
@@ -220,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 5. Certificate Modal Viewer
+    // 4. Certificate PDF Modal
     const certModal = document.getElementById('cert-modal');
     const modalTitle = document.getElementById('modal-cert-title');
     const modalIssuer = document.getElementById('modal-cert-issuer');
@@ -230,9 +103,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const modalDownload = document.getElementById('modal-cert-download');
     const modalClose = document.getElementById('modal-close-btn');
 
-    window.openCertificate = function(title, pdfFile, issuer, score, code, date) {
+    window.openCertificate = function (title, pdfFile, issuer, score, code) {
         if (!certModal) return;
-
         if (modalTitle) modalTitle.textContent = title;
         if (modalIssuer) modalIssuer.textContent = issuer;
         if (modalScore) modalScore.textContent = score ? `Score: ${score}` : '';
@@ -242,7 +114,6 @@ document.addEventListener('DOMContentLoaded', () => {
             modalDownload.href = pdfFile;
             modalDownload.setAttribute('download', pdfFile);
         }
-
         certModal.classList.add('active');
         document.body.style.overflow = 'hidden';
     };
@@ -254,42 +125,34 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.style.overflow = '';
     }
 
-    if (modalClose) {
-        modalClose.addEventListener('click', closeCertModal);
-    }
-
+    if (modalClose) modalClose.addEventListener('click', closeCertModal);
     if (certModal) {
         certModal.addEventListener('click', (e) => {
-            if (e.target === certModal) {
-                closeCertModal();
-            }
+            if (e.target === certModal) closeCertModal();
         });
     }
-
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && certModal && certModal.classList.contains('active')) {
             closeCertModal();
         }
     });
 
-    // 6. Copy to Clipboard Utility
-    window.copyText = function(text, label) {
+    // 5. Copy to Clipboard & Toast
+    window.copyText = function (text, label) {
         navigator.clipboard.writeText(text).then(() => {
-            showToast(`${label || 'Copied'} copied to clipboard!`, 'fa-check-circle');
+            showToast(`${label || 'Text'} copied to clipboard!`, 'fa-check-circle');
         }).catch(() => {
-            // Fallback
             const temp = document.createElement('textarea');
             temp.value = text;
             document.body.appendChild(temp);
             temp.select();
             document.execCommand('copy');
             document.body.removeChild(temp);
-            showToast(`${label || 'Copied'} copied!`, 'fa-check-circle');
+            showToast(`${label || 'Text'} copied!`, 'fa-check-circle');
         });
     };
 
-    // 7. Toast Notification Utility
-    window.showToast = function(message, iconClass = 'fa-info-circle') {
+    window.showToast = function (message, iconClass = 'fa-info-circle') {
         const container = document.getElementById('toast-container');
         if (!container) return;
 
@@ -300,17 +163,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         setTimeout(() => {
             toast.style.opacity = '0';
-            toast.style.transform = 'translateX(50px)';
-            toast.style.transition = 'all 0.3s ease';
-            setTimeout(() => {
-                if (toast.parentNode) {
-                    toast.parentNode.removeChild(toast);
-                }
-            }, 300);
-        }, 3200);
+            toast.style.transform = 'translateX(40px)';
+            toast.style.transition = 'all 0.25s ease';
+            setTimeout(() => toast.remove(), 250);
+        }, 3000);
     };
 
-    // 8. Contact Form Handling
+    // 6. Contact Form (mailto)
     const contactForm = document.getElementById('contact-form');
     if (contactForm) {
         contactForm.addEventListener('submit', (e) => {
@@ -320,19 +179,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const message = document.getElementById('contact-message').value.trim();
 
             if (!name || !email || !message) {
-                showToast('Please fill out all fields before sending.', 'fa-exclamation-triangle');
+                showToast('Please fill out all fields.', 'fa-exclamation-triangle');
                 return;
             }
 
             const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
             const body = encodeURIComponent(`Hello Udhayakrishna,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-            
-            showToast('Opening your email client to send message...', 'fa-paper-plane');
-            window.location.href = `mailto:717825f255@kce.ac.in?subject=${subject}&body=${body}`;
+            showToast('Opening your email client...', 'fa-paper-plane');
+            window.location.href = `mailto:udhayadurai.0804@gmail.com?subject=${subject}&body=${body}`;
         });
     }
 
-    // 9. Smooth Scroll Reveal Observer
+    // 7. Smooth Scroll Reveal Observer
     const revealEls = document.querySelectorAll('.reveal');
     if (revealEls.length > 0) {
         if ('IntersectionObserver' in window) {
@@ -343,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         obs.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.12 });
+            }, { threshold: 0.1 });
 
             revealEls.forEach(el => observer.observe(el));
         } else {

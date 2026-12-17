@@ -1,96 +1,60 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="cyan" data-mode="dark">
+<html lang="en" data-mode="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Udhayakrishna D | IT Undergraduate &amp; Software Developer</title>
+    <title>Udhayakrishna D | Software Developer Portfolio</title>
     <meta name="description"
-        content="Portfolio of Udhayakrishna D — 1st Year Information Technology student at Karpagam College of Engineering. C/C++ Developer, Web Enthusiast, and Problem Solver.">
+        content="Portfolio of Udhayakrishna D — B.Tech Information Technology student at Karpagam College of Engineering (CGPA 8.13). Full Stack Developer, Problem Solver (1,945+ DSA problems), and ML Researcher.">
     <meta name="author" content="Udhayakrishna D">
-    <meta name="keywords"
-        content="Udhayakrishna D, Udhayakrishna Durairaj, Portfolio, Information Technology, Karpagam College of Engineering, C Programming, Web Developer">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Udhayakrishna D | Portfolio">
+    <meta property="og:title" content="Udhayakrishna D | Software Developer Portfolio">
     <meta property="og:description"
-        content="Minimalist developer portfolio with interactive terminal, verified certificates, and custom accent themes.">
+        content="B.Tech Information Technology Student | Aspiring Software Developer. Building practical solutions through code, creativity, and problem solving.">
     <meta property="og:image" content="UDHAYA PHOTO.jpg">
     <meta property="og:type" content="website">
 
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-    <!-- Background Elements -->
-    <div class="bg-grid-overlay"></div>
-    <div class="bg-radial-glow"></div>
+    <!-- Subtle Ambient Background -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-orb ambient-orb-1"></div>
+        <div class="ambient-orb ambient-orb-2"></div>
+        <div class="ambient-grid"></div>
+    </div>
     <div class="scroll-progress-bar" id="scroll-progress"></div>
 
-    <!-- Navigation Bar -->
+    <!-- Navigation -->
     <nav class="navbar" id="main-navbar">
         <div class="nav-container">
-            <a href="#hero" class="nav-brand">
-                <span class="prompt-user">udhaya</span><span class="prompt-at">@</span><span
-                    class="prompt-host">dev</span>:<span class="prompt-path">~</span><span
-                    class="prompt-symbol">$</span><span class="cursor-blink">_</span>
-            </a>
+            <a href="#hero" class="nav-brand">udhayakrishna<span>.</span></a>
 
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#about" class="nav-link"><span class="nav-num">01.</span>// about</a></li>
-                <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span>// skills</a></li>
-                <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span>// projects</a></li>
-                <li><a href="#certificates" class="nav-link"><span class="nav-num">04.</span>// certs</a></li>
-                <li><a href="#terminal-section" class="nav-link"><span class="nav-num">05.</span>// terminal</a></li>
-                <li><a href="#contact" class="nav-link"><span class="nav-num">06.</span>// contact</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
 
             <div class="nav-actions">
-                <!-- Light / Dark Mode Toggle -->
-                <button class="mode-toggle-btn" id="mode-toggle-btn" title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">
+                <button class="icon-btn" id="mode-toggle-btn" title="Toggle Light/Dark Mode"
+                    aria-label="Toggle Light/Dark Mode">
                     <i class="fas fa-sun" id="mode-toggle-icon"></i>
                 </button>
-
-                <!-- Theme Switcher -->
-                <div class="theme-switcher">
-                    <button class="theme-btn" id="theme-toggle-btn" title="Change Theme Accent">
-                        <span class="theme-indicator dot-cyan" id="current-theme-indicator"></span>
-                        <span id="current-theme-label">Cyan</span>
-                        <i class="fas fa-chevron-down" style="font-size: 0.7rem; color: var(--text-muted);"></i>
-                    </button>
-
-                    <div class="theme-dropdown" id="theme-dropdown">
-                        <button class="theme-option active" data-theme="cyan">
-                            <span class="color-dot dot-cyan"></span> Cyberpunk Cyan
-                        </button>
-                        <button class="theme-option" data-theme="violet">
-                            <span class="color-dot dot-violet"></span> Neon Violet
-                        </button>
-                        <button class="theme-option" data-theme="emerald">
-                            <span class="color-dot dot-emerald"></span> Matrix Emerald
-                        </button>
-                        <button class="theme-option" data-theme="indigo">
-                            <span class="color-dot dot-indigo"></span> Electric Indigo
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Resume Link -->
                 <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline btn-sm nav-resume-btn">
-                    <i class="fas fa-file-alt"></i> Resume ↗
+                    Resume <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i>
                 </a>
-
-                <!-- Mobile Hamburger Toggle -->
                 <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -98,29 +62,22 @@
         </div>
     </nav>
 
-    <!-- Main Container -->
     <main>
-
         <!-- Hero Section -->
         <section id="hero">
             <div class="container">
                 <div class="hero-grid">
-                    <!-- Left Hero Content -->
-                    <div class="hero-left">
-                        <div class="hero-status-pill">
-                            <span class="status-indicator"></span>
-                            <span>status: open to internships &amp; collaborative builds</span>
-                        </div>
-
-                        <div class="hero-command">
-                            guest@udhaya-box:~$ <span>./introduce_self.sh</span>
+                    <div>
+                        <div class="hero-badge">
+                            <span class="status-dot"></span>
+                            <span>B.Tech IT @ Karpagam College of Engineering · CGPA 8.13</span>
                         </div>
 
                         <h1 class="hero-title">
-                            Udhayakrishna <span class="text-accent">D</span>
+                            Udhayakrishna <span class="text-gradient">D</span>
                         </h1>
 
-                        <p class="hero-subtitle-role">
+                        <p class="hero-role">
                             B.Tech Information Technology Student | Aspiring Software Developer
                         </p>
 
@@ -128,104 +85,54 @@
                             &ldquo;Building Practical Solutions Through Code, Creativity, and Problem Solving.&rdquo;
                         </h2>
 
-                        <div class="hero-typing-wrap">
-                            <span class="typing-prefix">&gt;</span>
-                            <span id="hero-typing-text">B.Tech Information Technology Student</span>
-                            <span class="typing-cursor">_</span>
-                        </div>
-
                         <p class="hero-desc">
-                            Passionate Information Technology undergraduate at <strong>Karpagam College of Engineering</strong>
-                            with a strong interest in Software Development, Data Structures &amp; Algorithms, and Full Stack
-                            Web Development. Focused on writing clean code and building practical, real-world applications.
+                            I am pursuing a B.Tech in Information Technology with a strong foundation in programming,
+                            data structures, algorithms, and database management—focused on building useful,
+                            real-world software applications.
                         </p>
 
                         <div class="hero-actions">
                             <a href="#projects" class="btn btn-primary">
-                                <i class="fas fa-code-branch"></i> View Projects
+                                <i class="fas fa-layer-group"></i> View Projects
                             </a>
-                            <a href="udhaya resume.pdf" download="Udhayakrishna_Resume.pdf" class="btn btn-outline">
+                            <a href="udhaya resume.pdf" download="Udhayakrishna_D_Resume.pdf" class="btn btn-outline">
                                 <i class="fas fa-download"></i> Download Resume
                             </a>
-                            <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline" title="Preview Resume PDF">
-                                <i class="fas fa-external-link-alt"></i> Preview
-                            </a>
                             <a href="#contact" class="btn btn-outline">
-                                <i class="fas fa-terminal"></i> Contact
+                                Get in Touch
                             </a>
                         </div>
 
                         <div class="hero-socials">
-                            <span class="hero-socials-label">FIND ME ON //</span>
-                            <a href="https://github.com/udhai-gh" target="_blank" class="social-icon-link"
-                                title="GitHub: udhai-gh">
-                                <i class="fab fa-github"></i>
+                            <span class="hero-socials-label">CONNECT //</span>
+                            <a href="https://github.com/udhai-gh" target="_blank" class="social-pill">
+                                <i class="fab fa-github"></i> GitHub
                             </a>
-                            <a href="https://www.linkedin.com/in/udhayakrishna-d-9b0a04373" target="_blank"
-                                class="social-icon-link" title="LinkedIn">
-                                <i class="fab fa-linkedin-in"></i>
+                            <a href="https://www.linkedin.com/in/udhaya084" target="_blank" class="social-pill">
+                                <i class="fab fa-linkedin-in"></i> LinkedIn
                             </a>
-                            <a href="https://leetcode.com/u/udhaya_084/" target="_blank" class="social-icon-link"
-                                title="LeetCode: udhaya_084">
-                                <i class="fas fa-code"></i>
-                            </a>
-                            <a href="https://www.codechef.com/users/udhaya_084" target="_blank" class="social-icon-link"
-                                title="CodeChef: udhaya_084">
-                                <i class="fas fa-utensils"></i>
-                            </a>
-                            <a href="https://www.geeksforgeeks.org/profile/udhaya084" target="_blank"
-                                class="social-icon-link" title="GeeksforGeeks">
-                                <i class="fas fa-laptop-code"></i>
+                            <a href="https://codolio.com/profile/udhaya_084" target="_blank" class="social-pill">
+                                <i class="fas fa-chart-line"></i> Codolio
                             </a>
                         </div>
                     </div>
 
-                    <!-- Right Profile / Terminal Card -->
-                    <div class="hero-right">
-                        <div class="terminal-window hero-card-window">
-                            <div class="terminal-header">
-                                <div class="terminal-dots">
-                                    <span class="dot dot-red"></span>
-                                    <span class="dot dot-yellow"></span>
-                                    <span class="dot dot-green"></span>
-                                </div>
-                                <div class="terminal-title">sysinfo.sh — 80x24</div>
-                                <div class="terminal-actions">
-                                    <i class="fas fa-microchip" style="color: var(--accent);"></i>
-                                </div>
+                    <div class="card hero-profile-card">
+                        <div class="hero-photo-wrap">
+                            <img src="UDHAYA PHOTO.jpg" alt="Udhayakrishna D">
+                        </div>
+                        <div class="hero-metrics">
+                            <div class="metric-box">
+                                <span class="metric-val">1,945+</span>
+                                <span class="metric-lbl">DSA Problems</span>
                             </div>
-
-                            <div class="hero-profile-container">
-                                <div class="hero-avatar-frame">
-                                    <img src="UDHAYA PHOTO.jpg" alt="Udhayakrishna D">
-                                </div>
-
-                                <div class="hero-spec-list">
-                                    <div class="spec-line">
-                                        <span class="spec-key">USER</span>
-                                        <span class="spec-val">udhai-gh</span>
-                                    </div>
-                                    <div class="spec-line">
-                                        <span class="spec-key">DEGREE</span>
-                                        <span class="spec-val">B.Tech IT (2025–2029)</span>
-                                    </div>
-                                    <div class="spec-line">
-                                        <span class="spec-key">INSTITUTION</span>
-                                        <span class="spec-val">Karpagam College of Eng.</span>
-                                    </div>
-                                    <div class="spec-line">
-                                        <span class="spec-key">ROLL NO</span>
-                                        <span class="spec-val">717825F255</span>
-                                    </div>
-                                    <div class="spec-line">
-                                        <span class="spec-key">IIT BOMBAY C</span>
-                                        <span class="spec-val text-accent">Score: 87.50%</span>
-                                    </div>
-                                    <div class="spec-line">
-                                        <span class="spec-key">LOCATION</span>
-                                        <span class="spec-val">Salem / Coimbatore, TN</span>
-                                    </div>
-                                </div>
+                            <div class="metric-box">
+                                <span class="metric-val">8.13</span>
+                                <span class="metric-lbl">B.Tech CGPA</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">47</span>
+                                <span class="metric-lbl">Contests</span>
                             </div>
                         </div>
                     </div>
@@ -233,699 +140,621 @@
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- About & Education -->
         <section id="about">
             <div class="container">
-                <div class="section-tag">01. ABOUT_ME</div>
-                <h2 class="section-title">Developer Overview &amp; Background</h2>
-                <p class="section-subtitle">
-                    A technical summary of my educational path, core philosophies, and engineering interests.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">01 · About Me</span>
+                    <h2 class="section-title">Engineering Foundation &amp; Education</h2>
+                    <p class="section-subtitle">
+                        Driven by curiosity, algorithmic thinking, and a commitment to building reliable full-stack software.
+                    </p>
+                </div>
 
                 <div class="about-grid">
-                    <!-- Neofetch Card -->
-                    <div class="neofetch-card reveal">
-                        <div class="neofetch-header">
-                            <i class="fas fa-terminal text-accent"></i>
-                            <span class="neofetch-user">udhaya@kce-workstation</span>
-                        </div>
-                        <div class="neofetch-body">
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Full Name:</span>
-                                <span class="neofetch-value">Udhayakrishna Durairaj</span>
+                    <div class="card about-card reveal">
+                        <p>
+                            I am a B.Tech Information Technology student at <strong>Karpagam College of Engineering</strong>
+                            (Expected Graduation: 2029, CGPA: 8.13) with a strong foundation in programming, Data
+                            Structures and Algorithms, and database management.
+                        </p>
+                        <p>
+                            My primary interest lies in Software Development and Full Stack Engineering—turning ideas
+                            into practical, real-world applications using React.js, Python/Flask, Java, Node.js, and
+                            relational databases like MySQL.
+                        </p>
+                        <p>
+                            Beyond academics, I actively sharpen my problem-solving skills through competitive
+                            programming (1,945+ problems solved across CodeChef, LeetCode, and GeeksforGeeks),
+                            hackathons like Smart India Hackathon and HackSpark, and applied machine learning research.
+                        </p>
+
+                        <div class="about-meta-grid">
+                            <div class="meta-item">
+                                <span>Location</span>
+                                <strong>Attur, Salem / Coimbatore, TN</strong>
                             </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Degree:</span>
-                                <span class="neofetch-value">B.Tech Information Technology</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Affiliation:</span>
-                                <span class="neofetch-value">Karpagam College of Engineering, CBE</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Roll Number:</span>
-                                <span class="neofetch-value">717825F255</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Official Email:</span>
-                                <span class="neofetch-value">717825f255@kce.ac.in</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Origin / Base:</span>
-                                <span class="neofetch-value">Attur, Salem &amp; Coimbatore, Tamil Nadu</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Primary Stack:</span>
-                                <span class="neofetch-value">C, C++, Java, Python, React.js, SQL</span>
-                            </div>
-                            <div class="neofetch-row">
-                                <span class="neofetch-label">Focus Areas:</span>
-                                <span class="neofetch-value">DSA, Full Stack Development, Real-World Apps</span>
+                            <div class="meta-item">
+                                <span>Email</span>
+                                <strong>udhayadurai.0804@gmail.com</strong>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Bio & Quick Stats Card -->
-                    <div class="about-bio-card reveal">
-                        <div class="about-bio-text">
-                            <p>
-                                I am a B.Tech Information Technology student at Karpagam College of Engineering with a
-                                strong passion for software development and building practical, real-world applications.
-                            </p>
-                            <p>
-                                My core interests lie in Data Structures and Algorithms, Full Stack Development, and
-                                designing clean, user-friendly web experiences. I enjoy breaking down complex problems
-                                into efficient code and regularly practice algorithmic challenges on LeetCode, CodeChef,
-                                and GeeksforGeeks.
-                            </p>
-                            <p>
-                                Committed to continuous learning, I strive to strengthen my engineering fundamentals
-                                while exploring modern frontend and backend technologies to create reliable software.
-                            </p>
-                        </div>
-
-                        <div class="about-highlights">
-                            <div class="highlight-box">
-                                <span class="highlight-number">87.5%</span>
-                                <span class="highlight-label">IIT Bombay C Score</span>
+                    <div class="edu-stack">
+                        <div class="card edu-card reveal">
+                            <div class="edu-top">
+                                <span class="edu-period">2025 – 2029 (Expected)</span>
+                                <span class="edu-score">CGPA: 8.13</span>
                             </div>
-                            <div class="highlight-box">
-                                <span class="highlight-number">2029</span>
-                                <span class="highlight-label">Graduation Year</span>
+                            <h3 class="edu-degree">B.Tech – Information Technology</h3>
+                            <p class="edu-school">Karpagam College of Engineering, Coimbatore</p>
+                        </div>
+
+                        <div class="card edu-card reveal">
+                            <div class="edu-top">
+                                <span class="edu-period">Completed 2025</span>
+                                <span class="edu-score">95.33% · Cutoff 187</span>
                             </div>
-                            <div class="highlight-box">
-                                <span class="highlight-number">3+</span>
-                                <span class="highlight-label">Coding Platforms</span>
+                            <h3 class="edu-degree">Higher Secondary (12th Standard)</h3>
+                            <p class="edu-school">Vivekananda Matric Higher Secondary School, Attur, Salem (572/600)</p>
+                        </div>
+
+                        <div class="card edu-card reveal">
+                            <div class="edu-top">
+                                <span class="edu-period">Completed 2023</span>
+                                <span class="edu-score">94.6%</span>
                             </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Academic Timeline -->
-                <div class="education-timeline">
-                    <h3 class="timeline-title">
-                        <i class="fas fa-graduation-cap text-accent"></i>
-                        <span>// ACADEMIC_JOURNEY.log</span>
-                    </h3>
-
-                    <div class="timeline-items">
-                        <!-- College -->
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <span class="timeline-period">2025 — 2029 [Current]</span>
-                            <h4 class="timeline-degree">B.Tech – Information Technology</h4>
-                            <p class="timeline-institution">
-                                Karpagam College of Engineering, Coimbatore, Tamil Nadu
-                            </p>
-                        </div>
-
-                        <!-- 12th Grade -->
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <span class="timeline-period">2023 — 2025</span>
-                            <h4 class="timeline-degree">Higher Secondary Certificate (12th Grade / HSC)</h4>
-                            <p class="timeline-institution">
-                                Vivekananda Matric Higher Secondary School, Attur, Salem
-                            </p>
-                        </div>
-
-                        <!-- 10th Grade -->
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <span class="timeline-period">Passed in 2023</span>
-                            <h4 class="timeline-degree">Secondary School Leaving Certificate (10th Grade / SSLC)</h4>
-                            <p class="timeline-institution">
-                                Vivekananda Matric Higher Secondary School, Attur, Salem
-                            </p>
+                            <h3 class="edu-degree">SSLC (10th Standard)</h3>
+                            <p class="edu-school">Vivekananda Matric Higher Secondary School, Attur, Salem (473/500)</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Section -->
+        <!-- Technical Skills -->
         <section id="skills">
             <div class="container">
-                <div class="section-tag">02. TECH_STACK</div>
-                <h2 class="section-title">Technical Competencies &amp; Toolchain</h2>
-                <p class="section-subtitle">
-                    A curated breakdown of programming languages, foundational computer science subjects, and developer tools.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">02 · Technical Skills</span>
+                    <h2 class="section-title">Technologies &amp; Core Competencies</h2>
+                    <p class="section-subtitle">
+                        Languages, frameworks, databases, and computer science fundamentals used across my projects.
+                    </p>
+                </div>
 
                 <div class="skills-grid">
-                    <!-- Programming Languages -->
-                    <div class="skill-card reveal">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-code"></i></div>
-                            <h3 class="skill-card-title">Programming Languages</h3>
+                    <div class="card skill-card reveal">
+                        <div class="skill-head">
+                            <div class="skill-icon"><i class="fas fa-code"></i></div>
+                            <h3>Programming Languages</h3>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-terminal"></i> C</span>
-                            <span class="skill-tag"><i class="fas fa-code"></i> C++</span>
-                            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
-                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
-                        </div>
-                    </div>
-
-                    <!-- Frontend -->
-                    <div class="skill-card reveal">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-laptop-code"></i></div>
-                            <h3 class="skill-card-title">Frontend</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
-                            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
-                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
-                            <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
+                        <div class="skill-pills">
+                            <span class="skill-pill">C</span>
+                            <span class="skill-pill">C++</span>
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">JavaScript</span>
                         </div>
                     </div>
 
-                    <!-- Backend -->
-                    <div class="skill-card reveal">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-server"></i></div>
-                            <h3 class="skill-card-title">Backend</h3>
+                    <div class="card skill-card reveal">
+                        <div class="skill-head">
+                            <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Web Technologies</h3>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
-                            <span class="skill-tag"><i class="fas fa-flask"></i> Flask</span>
-                        </div>
-                    </div>
-
-                    <!-- Database -->
-                    <div class="skill-card reveal">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-database"></i></div>
-                            <h3 class="skill-card-title">Database</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
-                            <span class="skill-tag"><i class="fas fa-table"></i> SQL</span>
+                        <div class="skill-pills">
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">React.js</span>
                         </div>
                     </div>
 
-                    <!-- Core CS & Tools -->
-                    <div class="skill-card reveal">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-cubes"></i></div>
-                            <h3 class="skill-card-title">Core CS &amp; Tools</h3>
+                    <div class="card skill-card reveal">
+                        <div class="skill-head">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <h3>Databases</h3>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-sitemap"></i> Data Structures</span>
-                            <span class="skill-tag"><i class="fas fa-project-diagram"></i> Algorithms</span>
-                            <span class="skill-tag"><i class="fas fa-cogs"></i> OOP Principles</span>
-                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
-                            <span class="skill-tag"><i class="fas fa-terminal"></i> VS Code</span>
+                        <div class="skill-pills">
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">MySQL</span>
+                            <span class="skill-pill">Firebase Realtime DB</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card reveal">
+                        <div class="skill-head">
+                            <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                            <h3>Core Concepts</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Data Structures &amp; Algorithms</span>
+                            <span class="skill-pill">Design &amp; Analysis of Algorithms</span>
+                            <span class="skill-pill">DBMS</span>
+                            <span class="skill-pill">Operating Systems</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card reveal">
+                        <div class="skill-head">
+                            <div class="skill-icon"><i class="fas fa-toolbox"></i></div>
+                            <h3>Tools &amp; Frameworks</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">Android Studio</span>
+                            <span class="skill-pill">Git &amp; GitHub</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
+        <!-- Projects & Academic Research -->
         <section id="projects">
             <div class="container">
-                <div class="section-tag">03. PROJECTS</div>
-                <h2 class="section-title">Featured Projects &amp; Repositories</h2>
-                <p class="section-subtitle">
-                    Practical engineering work, problem-solving repositories, and modern web application builds.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">03 · Projects &amp; Research</span>
+                    <h2 class="section-title">Featured Engineering Work</h2>
+                    <p class="section-subtitle">
+                        Real-world web, mobile, and machine learning projects built to solve practical problems.
+                    </p>
+                </div>
 
                 <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card">
-                        <div class="project-terminal-header">
-                            <span>repo: bus-management-system</span>
-                            <i class="fab fa-github"></i>
+                    <!-- Project 1: Food Bridge -->
+                    <article class="card project-card reveal">
+                        <div class="project-top">
+                            <span class="project-status live">Live &amp; Open Source</span>
+                            <i class="fas fa-hand-holding-heart" style="color: var(--accent-soft);"></i>
                         </div>
-                        <div class="project-body">
-                            <span class="project-meta-status"><i class="fas fa-circle"
-                                    style="font-size: 0.5rem;"></i> Active Application</span>
-                            <h3 class="project-title">Bus Management System</h3>
-                            <p class="project-desc">
-                                A web-based management application to organize and display bus routes, timetables, and
-                                transit schedules for students and commuters. Engineered to provide clear route discovery
-                                and intuitive schedule tracking.
-                            </p>
-                            <div class="project-tech">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                                <span>Local Storage</span>
-                            </div>
-                            <div class="project-footer">
-                                <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
-                                    <i class="fab fa-github"></i> GitHub Repository ↗
-                                </a>
-                            </div>
+                        <h3 class="project-title">Food Bridge</h3>
+                        <p class="project-desc">
+                            Food donation platform connecting donors (hotels and mess facilities) with receivers to reduce
+                            food waste. Supports posting surplus food availability and urgent food requests with interactive
+                            mapping and JWT authentication.
+                        </p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Vite</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQLAlchemy</span>
+                            <span>MySQL</span>
+                            <span>Leaflet.js</span>
+                            <span>JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: College Bus Tracking -->
+                    <article class="card project-card reveal">
+                        <div class="project-top">
+                            <span class="project-status">Under Testing</span>
+                            <i class="fas fa-bus" style="color: var(--accent-soft);"></i>
+                        </div>
+                        <h3 class="project-title">College Bus Tracking &amp; Route App</h3>
+                        <p class="project-desc">
+                            Android application providing college bus route details, travel schedules, and live
+                            GPS-based bus tracking to help day scholars identify suitable routes between college and
+                            their hometowns.
+                        </p>
+                        <div class="project-tech">
+                            <span>Android Studio</span>
+                            <span>Java</span>
+                            <span>XML</span>
+                            <span>Firebase Realtime DB</span>
+                            <span>Google Maps API</span>
+                            <span>GPS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Fastavel -->
+                    <article class="card project-card reveal">
+                        <div class="project-top">
+                            <span class="project-status">Under Testing</span>
+                            <i class="fas fa-qrcode" style="color: var(--accent-soft);"></i>
+                        </div>
+                        <h3 class="project-title">Fastavel Meal Management System</h3>
+                        <p class="project-desc">
+                            Hostel meal management application using time-based QR codes for controlled food distribution,
+                            student-wise meal tracking to prevent duplicate collection, and Veg/Non-Veg categorization to
+                            reduce wastage.
+                        </p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                            <span>QR Scanner</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub ↗
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Academic Research Highlight -->
+                <div class="card research-card reveal">
+                    <div>
+                        <span class="section-eyebrow" style="margin-bottom: 0.75rem;">Academic Research · KCE</span>
+                        <h3 class="project-title" style="margin-bottom: 0.5rem;">
+                            Brain Stroke Identification Using Traditional Machine Learning
+                        </h3>
+                        <p class="project-desc" style="margin-bottom: 0.85rem;">
+                            Co-authored CT-based brain stroke research using MobileNetV2 feature extraction and cGAN
+                            data augmentation. Benchmarked Decision Tree, Random Forest, KNN, Logistic Regression, and
+                            SVM (RBF kernel) across experimental evaluations.
+                        </p>
+                        <div class="project-tech" style="margin-bottom: 0;">
+                            <span>MobileNetV2</span>
+                            <span>cGAN Augmentation</span>
+                            <span>SVM (RBF Kernel)</span>
+                            <span>Medical Imaging ML</span>
+                        </div>
+                    </div>
+                    <div class="research-accuracy">
+                        <strong>89.63%</strong>
+                        <span>SVM + cGAN Accuracy</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitive Programming & Hackathons -->
+        <section id="achievements">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">04 · Competitive Programming &amp; Hackathons</span>
+                    <h2 class="section-title">1,945+ Problems Solved Across Platforms</h2>
+                    <p class="section-subtitle">
+                        Consistent algorithmic practice across 47 contests and national/intercollegiate hackathons.
+                    </p>
+                </div>
+
+                <div class="cp-stats-grid">
+                    <a href="https://www.codechef.com/users/udhaya_084" target="_blank" class="card cp-card reveal">
+                        <div class="cp-platform"><span>CodeChef · @udhaya_084</span> <i class="fas fa-arrow-up-right-from-square"></i></div>
+                        <div class="cp-number">1,500+</div>
+                        <div class="cp-meta">Problems Solved · Rating: 1182</div>
+                    </a>
+
+                    <a href="https://leetcode.com/u/udhaya084/" target="_blank" class="card cp-card reveal">
+                        <div class="cp-platform"><span>LeetCode · @udhaya084</span> <i class="fas fa-arrow-up-right-from-square"></i></div>
+                        <div class="cp-number">105</div>
+                        <div class="cp-meta">Problems Solved · Rating: 1307</div>
+                    </a>
+
+                    <a href="https://www.geeksforgeeks.org/profile/udhaya084" target="_blank" class="card cp-card reveal">
+                        <div class="cp-platform"><span>GeeksforGeeks · @udhaya084</span> <i class="fas fa-arrow-up-right-from-square"></i></div>
+                        <div class="cp-number">120</div>
+                        <div class="cp-meta">Problems Solved</div>
+                    </a>
+
+                    <a href="https://codolio.com/profile/udhaya_084" target="_blank" class="card cp-card reveal">
+                        <div class="cp-platform"><span>Codolio · @udhaya_084</span> <i class="fas fa-arrow-up-right-from-square"></i></div>
+                        <div class="cp-number">47</div>
+                        <div class="cp-meta">Contests Competed</div>
+                    </a>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="card achievement-card reveal">
+                        <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                        <div>
+                            <h4>Smart India Hackathon (2025)</h4>
+                            <p>Shortlisted for Round 2 with an innovative software solution.</p>
                         </div>
                     </div>
 
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <div class="project-terminal-header">
-                            <span>repo: competitive-programming-core</span>
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <div class="project-body">
-                            <span class="project-meta-status"><i class="fas fa-sync fa-spin"
-                                    style="font-size: 0.5rem;"></i> Daily Solutions</span>
-                            <h3 class="project-title">Algorithmic Problem Solving Suite</h3>
-                            <p class="project-desc">
-                                A continuous collection of algorithmic implementations in C and C++ targeting Arrays,
-                                Two Pointers, String manipulation, Recursion, and Sorting. Practiced regularly on LeetCode
-                                and CodeChef.
-                            </p>
-                            <div class="project-tech">
-                                <span>C Language</span>
-                                <span>C++</span>
-                                <span>Data Structures</span>
-                                <span>Algorithms</span>
-                            </div>
-                            <div class="project-footer">
-                                <a href="https://leetcode.com/u/udhaya_084/" target="_blank" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i> LeetCode Profile ↗
-                                </a>
-                                <a href="https://www.codechef.com/users/udhaya_084" target="_blank" class="project-link"
-                                    style="margin-left: auto;">
-                                    <i class="fas fa-external-link-alt"></i> CodeChef ↗
-                                </a>
-                            </div>
+                    <div class="card achievement-card reveal">
+                        <div class="achievement-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <h4>HackSpark – Nehru Group (2026)</h4>
+                            <p>Shortlisted for the final round among 530 participating teams.</p>
                         </div>
                     </div>
 
-                    <!-- Project 3 -->
-                    <div class="project-card">
-                        <div class="project-terminal-header">
-                            <span>repo: udhaya-portfolio-v2</span>
-                            <i class="fas fa-terminal"></i>
+                    <div class="card achievement-card reveal">
+                        <div class="achievement-icon"><i class="fas fa-code"></i></div>
+                        <div>
+                            <h4>ICPC Asia West Online Round (2026)</h4>
+                            <p>Competed in the Amritapuri Region algorithmic programming contest.</p>
                         </div>
-                        <div class="project-body">
-                            <span class="project-meta-status"><i class="fas fa-check"
-                                    style="font-size: 0.5rem;"></i> Production Ready</span>
-                            <h3 class="project-title">Developer Portfolio v2.0</h3>
-                            <p class="project-desc">
-                                A high-contrast, developer-oriented portfolio with a monospace terminal aesthetic,
-                                dynamic theme accent switcher (Cyan, Violet, Emerald, Indigo), interactive terminal emulator,
-                                and verified certificate inspection modal.
-                            </p>
-                            <div class="project-tech">
-                                <span>Modern HTML5</span>
-                                <span>CSS Variables</span>
-                                <span>Vanilla JS</span>
-                                <span>GitHub Pages</span>
-                            </div>
-                            <div class="project-footer">
-                                <a href="https://github.com/udhai-gh/UDHAYA-PORTFOLIO" target="_blank" class="project-link">
-                                    <i class="fab fa-github"></i> Repository Source ↗
-                                </a>
-                            </div>
+                    </div>
+
+                    <div class="card achievement-card reveal">
+                        <div class="achievement-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div>
+                            <h4>Vigyan Intercollege Project Expo</h4>
+                            <p>Showcased engineering prototypes at the intercollege project expo.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Certificates Section -->
-        <section id="certificates">
+        <!-- Certifications -->
+        <section id="certifications">
             <div class="container">
-                <div class="section-tag">04. CERTIFICATIONS</div>
-                <h2 class="section-title">Verified Technical Accreditations</h2>
-                <p class="section-subtitle">
-                    Official certifications verified with direct PDF preview and credential IDs.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">05 · Certifications</span>
+                    <h2 class="section-title">Verified Credentials &amp; Courses</h2>
+                    <p class="section-subtitle">
+                        Industry and academic certifications across programming, databases, IoT, and AI search.
+                    </p>
+                </div>
 
                 <div class="certs-grid">
-                    <!-- Certificate 1: IIT Bombay C -->
-                    <div class="cert-card">
-                        <div class="cert-badge-row">
-                            <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified Credential</span>
-                            <span class="cert-score-pill">Score: 87.50%</span>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">Spoken Tutorial, IIT Bombay · 87.50%</div>
+                            <h3 class="cert-title">C Training Certification</h3>
+                            <p class="cert-desc">Completed C training &amp; remote examination (2 Credits, ID: 4575813KF3).</p>
                         </div>
-
-                        <h3 class="cert-title">Certificate for Completion of C Training</h3>
-                        <p class="cert-issuer">// EduPyramids, SINE, IIT Bombay</p>
-                        <p class="cert-desc">
-                            Successfully completed comprehensive C programming training and remote examination conducted
-                            by IIT Bombay, organized at Karpagam College of Engineering. Awarded 2 academic credits with an
-                            honors score.
-                        </p>
-
-                        <div class="cert-details-meta">
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Credential Code:</span>
-                                <span style="color: var(--accent); font-weight: 600;">4575813KF3</span>
-                            </div>
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Credits Earned:</span>
-                                <span>2 Academic Credits</span>
-                            </div>
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Date of Issue:</span>
-                                <span>01 December 2025</span>
-                            </div>
-                        </div>
-
                         <div class="cert-actions">
                             <button class="btn btn-primary btn-sm"
-                                onclick="openCertificate('Certificate for Completion of C Training', 'udhai cer 1.pdf', 'EduPyramids, SINE, IIT Bombay', '87.50%', '4575813KF3', '01 Dec 2025')">
+                                onclick="openCertificate('C Training Certification', 'udhai cer 1.pdf', 'Spoken Tutorial, IIT Bombay', '87.50%', '4575813KF3')">
                                 <i class="fas fa-eye"></i> Preview PDF
                             </button>
-                            <a href="udhai cer 1.pdf" download="Udhayakrishna_IIT_Bombay_C_Certificate.pdf"
-                                class="btn btn-outline btn-sm">
+                            <a href="udhai cer 1.pdf" download="Udhayakrishna_IIT_Bombay_C.pdf" class="btn btn-outline btn-sm">
                                 <i class="fas fa-download"></i> Download
                             </a>
-                            <button class="btn btn-outline btn-sm" onclick="copyText('4575813KF3', 'Credential ID')"
-                                title="Copy Credential ID">
-                                <i class="fas fa-copy"></i>
-                            </button>
                         </div>
                     </div>
 
-                    <!-- Certificate 2: C Programming Basics -->
-                    <div class="cert-card">
-                        <div class="cert-badge-row">
-                            <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified Credential</span>
-                            <span class="cert-score-pill">Completed</span>
-                        </div>
-
-                        <h3 class="cert-title">C Programming Basics Certification</h3>
-                        <p class="cert-issuer">// Technical Examination Board</p>
-                        <p class="cert-desc">
-                            Demonstrated proficiency in foundational programming paradigms including syntax, control
-                            structures, arrays, pointers, functions, and memory allocation in C.
-                        </p>
-
-                        <div class="cert-details-meta">
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Credential Code:</span>
-                                <span style="color: var(--accent); font-weight: 600;">9085821</span>
-                            </div>
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Domain:</span>
-                                <span>C Programming Fundamentals</span>
-                            </div>
-                            <div class="cert-meta-row">
-                                <span style="color: var(--text-muted);">Date of Issue:</span>
-                                <span>02 October 2025</span>
-                            </div>
-                        </div>
-
-                        <div class="cert-actions">
-                            <button class="btn btn-primary btn-sm"
-                                onclick="openCertificate('C Programming Basics Certification', 'udhai cer2.pdf', 'Technical Certification', 'Passed', '9085821', '02 Oct 2025')">
-                                <i class="fas fa-eye"></i> Preview PDF
-                            </button>
-                            <a href="udhai cer2.pdf" download="Udhayakrishna_C_Basics_Certificate.pdf"
-                                class="btn btn-outline btn-sm">
-                                <i class="fas fa-download"></i> Download
-                            </a>
-                            <button class="btn btn-outline btn-sm" onclick="copyText('9085821', 'Credential ID')"
-                                title="Copy Credential ID">
-                                <i class="fas fa-copy"></i>
-                            </button>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">NPTEL · 12-Week Course (2026)</div>
+                            <h3 class="cert-title">Introduction to Internet of Things (Elite)</h3>
+                            <p class="cert-desc">Earned Elite certification in the 12-week NPTEL IoT architecture &amp; protocols course.</p>
                         </div>
                     </div>
-                </div>
 
-                <!-- Coding Profiles Footprint Strip -->
-                <div class="profiles-strip">
-                    <h3 class="profiles-title">
-                        <i class="fas fa-network-wired text-accent"></i>
-                        <span>// CODING_PROFILES_AND_NETWORKS</span>
-                    </h3>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">MongoDB (2026) · 5 Certifications</div>
+                            <h3 class="cert-title">MongoDB, Vector Search &amp; AI Agents</h3>
+                            <p class="cert-desc">MongoDB Basics, Building RAG Apps, AI-Powered Vector Search, AI Agents, and Resilient AI Strategy.</p>
+                        </div>
+                    </div>
 
-                    <div class="profiles-grid">
-                        <a href="https://leetcode.com/u/udhaya_084/" target="_blank" class="profile-card">
-                            <div class="profile-icon"><i class="fas fa-code"></i></div>
-                            <div class="profile-info">
-                                <h4>LeetCode</h4>
-                                <span>@udhaya_084 ↗</span>
-                            </div>
-                        </a>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">CodeChef · 20+ Certificates</div>
+                            <h3 class="cert-title">DSA, Learn SQL &amp; Learn Java</h3>
+                            <p class="cert-desc">20+ Data Structures &amp; Algorithms learning certificates along with SQL and Java tracks.</p>
+                        </div>
+                    </div>
 
-                        <a href="https://www.codechef.com/users/udhaya_084" target="_blank" class="profile-card">
-                            <div class="profile-icon"><i class="fas fa-utensils"></i></div>
-                            <div class="profile-info">
-                                <h4>CodeChef</h4>
-                                <span>@udhaya_084 ↗</span>
-                            </div>
-                        </a>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">LinkedIn Learning · 5 Courses</div>
+                            <h3 class="cert-title">Java, Python DSA &amp; Relational Databases</h3>
+                            <p class="cert-desc">Relational Databases Essential Training, Database Design Fundamentals, Java DSA, and Python DSA.</p>
+                        </div>
+                    </div>
 
-                        <a href="https://www.geeksforgeeks.org/profile/udhaya084" target="_blank" class="profile-card">
-                            <div class="profile-icon"><i class="fas fa-laptop-code"></i></div>
-                            <div class="profile-info">
-                                <h4>GeeksforGeeks</h4>
-                                <span>@udhaya084 ↗</span>
-                            </div>
-                        </a>
-
-                        <a href="https://github.com/udhai-gh" target="_blank" class="profile-card">
-                            <div class="profile-icon"><i class="fab fa-github"></i></div>
-                            <div class="profile-info">
-                                <h4>GitHub</h4>
-                                <span>@udhai-gh ↗</span>
-                            </div>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/udhayakrishna-d-9b0a04373" target="_blank"
-                            class="profile-card">
-                            <div class="profile-icon"><i class="fab fa-linkedin-in"></i></div>
-                            <div class="profile-info">
-                                <h4>LinkedIn</h4>
-                                <span>udhayakrishna-d ↗</span>
-                            </div>
-                        </a>
+                    <div class="card cert-card reveal">
+                        <div>
+                            <div class="cert-issuer">Technical Examination · ID: 9085821</div>
+                            <h3 class="cert-title">C Programming Basics Certification</h3>
+                            <p class="cert-desc">Verified proficiency in C syntax, control flow, arrays, pointers, and functions.</p>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn btn-primary btn-sm"
+                                onclick="openCertificate('C Programming Basics', 'udhai cer2.pdf', 'Technical Certification', 'Passed', '9085821')">
+                                <i class="fas fa-eye"></i> Preview PDF
+                            </button>
+                            <a href="udhai cer2.pdf" download="Udhayakrishna_C_Basics.pdf" class="btn btn-outline btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Interactive Terminal Console Section -->
+        <!-- Interactive Developer Terminal (Preserved Functionality) -->
         <section id="terminal-section">
             <div class="container">
-                <div class="section-tag">05. TERMINAL</div>
-                <h2 class="section-title">Interactive Developer Console</h2>
-                <p class="section-subtitle">
-                    Execute commands directly inside the interactive terminal emulator. Type commands or click the shortcut chips.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">06 · Interactive Console</span>
+                    <h2 class="section-title">Developer CLI</h2>
+                    <p class="section-subtitle">
+                        Quickly inspect my profile, skills, projects, research, and contact info via terminal commands.
+                    </p>
+                </div>
 
-                <div class="terminal-window interactive-terminal">
+                <div class="terminal-window reveal">
                     <div class="terminal-header">
                         <div class="terminal-dots">
                             <span class="dot dot-red"></span>
                             <span class="dot dot-yellow"></span>
                             <span class="dot dot-green"></span>
                         </div>
-                        <div class="terminal-title">guest@udhaya-box: ~ (interactive bash shell)</div>
-                        <div class="terminal-actions">
-                            <button onclick="runPillCommand('clear')"
-                                style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-family:inherit;font-size:0.75rem;">
-                                [clear]
-                            </button>
-                        </div>
+                        <div>guest@udhaya-dev: ~</div>
+                        <button onclick="runPillCommand('clear')"
+                            style="background:none;border:none;color:#94a3b8;cursor:pointer;font-family:inherit;font-size:0.75rem;">
+                            [clear]
+                        </button>
                     </div>
 
                     <div class="terminal-interactive-body" id="terminal-interactive-body">
                         <div class="terminal-history" id="terminal-history">
                             <div class="terminal-output-line system">
-                                * Udhayakrishna D — Interactive Terminal Environment v2.4.0
-                            </div>
-                            <div class="terminal-output-line system">
-                                * Type <span class="text-accent" style="cursor: pointer;"
-                                    onclick="runPillCommand('help')">'help'</span> to view available commands.
-                            </div>
-                            <div class="terminal-output-line success">
-                                [STATUS: READY] Logged in as guest user.
+                                Type <span style="color:#a78bfa;cursor:pointer;" onclick="runPillCommand('help')">'help'</span>
+                                or click a quick command below.
                             </div>
                         </div>
-
-                        <!-- Live Input Row -->
                         <div class="terminal-input-row">
-                            <span class="terminal-prompt-label">guest@udhaya-box:~$</span>
+                            <span class="terminal-prompt-label">guest@udhaya-dev:~$</span>
                             <input type="text" class="terminal-input" id="terminal-input"
-                                placeholder="type a command (e.g. whoami, skills, projects, certs, theme emerald)..."
+                                placeholder="whoami, skills, projects, research, certs, contact..."
                                 autocomplete="off" spellcheck="false">
                         </div>
                     </div>
 
-                    <!-- Shortcut Pills -->
                     <div class="terminal-pills-bar">
-                        <span class="terminal-pills-label">QUICK COMMANDS:</span>
                         <button class="terminal-pill-btn" data-cmd="help">help</button>
                         <button class="terminal-pill-btn" data-cmd="whoami">whoami</button>
                         <button class="terminal-pill-btn" data-cmd="skills">skills</button>
                         <button class="terminal-pill-btn" data-cmd="projects">projects</button>
+                        <button class="terminal-pill-btn" data-cmd="research">research</button>
                         <button class="terminal-pill-btn" data-cmd="certs">certs</button>
                         <button class="terminal-pill-btn" data-cmd="contact">contact</button>
-                        <button class="terminal-pill-btn" data-cmd="matrix">matrix</button>
-                        <button class="terminal-pill-btn" data-cmd="theme emerald">theme emerald</button>
-                        <button class="terminal-pill-btn" data-cmd="theme violet">theme violet</button>
-                        <button class="terminal-pill-btn" data-cmd="theme cyan">theme cyan</button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- Contact -->
         <section id="contact">
             <div class="container">
-                <div class="section-tag">06. CONTACT</div>
-                <h2 class="section-title">Initiate Connection</h2>
-                <p class="section-subtitle">
-                    Whether you have an internship opportunity, project collaboration, or tech conversation in mind, reach out directly.
-                </p>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">07 · Contact</span>
+                    <h2 class="section-title">Let&rsquo;s Build Something Together</h2>
+                    <p class="section-subtitle">
+                        Open to software engineering internships, collaborative projects, and technical discussions.
+                    </p>
+                </div>
 
                 <div class="contact-grid">
-                    <!-- Left: Contact Details & 1-Click WhatsApp -->
-                    <div class="contact-info-panel">
-                        <!-- Email Tile -->
-                        <div class="contact-tile">
+                    <div class="contact-list">
+                        <div class="card contact-tile reveal">
                             <div class="contact-tile-left">
-                                <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
-                                <div class="contact-tile-text">
-                                    <h4>Official Email</h4>
-                                    <p>717825f255@kce.ac.in</p>
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>udhayadurai.0804@gmail.com</p>
                                 </div>
                             </div>
-                            <button class="copy-btn" onclick="copyText('717825f255@kce.ac.in', 'Email')">
+                            <button class="btn btn-outline btn-sm"
+                                onclick="copyText('udhayadurai.0804@gmail.com', 'Email')">
                                 <i class="fas fa-copy"></i> Copy
                             </button>
                         </div>
 
-                        <!-- Phone Tile -->
-                        <div class="contact-tile">
+                        <div class="card contact-tile reveal">
                             <div class="contact-tile-left">
-                                <div class="contact-icon-box"><i class="fas fa-phone-alt"></i></div>
-                                <div class="contact-tile-text">
-                                    <h4>Mobile</h4>
+                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
                                     <p>+91 9361764338</p>
                                 </div>
                             </div>
-                            <button class="copy-btn" onclick="copyText('+919361764338', 'Phone Number')">
+                            <button class="btn btn-outline btn-sm" onclick="copyText('+919361764338', 'Phone')">
                                 <i class="fas fa-copy"></i> Copy
                             </button>
                         </div>
 
-                        <!-- Location Tile -->
-                        <div class="contact-tile">
+                        <div class="card contact-tile reveal">
                             <div class="contact-tile-left">
-                                <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
-                                <div class="contact-tile-text">
-                                    <h4>Location</h4>
-                                    <p>Attur, Salem / Coimbatore, TN</p>
+                                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <p>Direct Chat</p>
                                 </div>
                             </div>
+                            <a href="https://wa.me/919361764338?text=Hello%20Udhayakrishna,%20I%20visited%20your%20portfolio!"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Message
+                            </a>
                         </div>
 
-                        <!-- Direct WhatsApp Action Card -->
-                        <div class="whatsapp-action-card">
-                            <div class="whatsapp-left">
-                                <i class="fab fa-whatsapp whatsapp-icon"></i>
-                                <div class="whatsapp-text">
-                                    <h4>Instant WhatsApp Chat</h4>
-                                    <p>Connect directly with me on WhatsApp</p>
+                        <div class="card contact-tile reveal">
+                            <div class="contact-tile-left">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Attur, Salem / Coimbatore, Tamil Nadu</p>
                                 </div>
                             </div>
-                            <a href="https://wa.me/919361764338?text=Hello%20Udhayakrishna,%20I%20reviewed%20your%20developer%20portfolio!"
-                                target="_blank" class="btn btn-whatsapp">
-                                <i class="fab fa-whatsapp"></i> Chat Now
-                            </a>
                         </div>
                     </div>
 
-                    <!-- Right: Contact Form -->
-                    <div class="contact-form-card">
+                    <div class="card contact-form-card reveal">
                         <form id="contact-form">
                             <div class="form-group">
-                                <label class="form-label" for="contact-name">// YOUR_NAME</label>
-                                <input type="text" id="contact-name" class="form-control"
-                                    placeholder="Enter your name" required>
+                                <label class="form-label" for="contact-name">Your Name</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Jane Doe" required>
                             </div>
-
                             <div class="form-group">
-                                <label class="form-label" for="contact-email">// YOUR_EMAIL</label>
-                                <input type="email" id="contact-email" class="form-control"
-                                    placeholder="name@example.com" required>
+                                <label class="form-label" for="contact-email">Your Email</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="jane@company.com"
+                                    required>
                             </div>
-
                             <div class="form-group">
-                                <label class="form-label" for="contact-message">// MESSAGE_PAYLOAD</label>
+                                <label class="form-label" for="contact-message">Message</label>
                                 <textarea id="contact-message" class="form-control"
-                                    placeholder="Write your message or inquiry here..." required></textarea>
+                                    placeholder="Tell me about the opportunity or project..." required></textarea>
                             </div>
-
                             <button type="submit" class="btn btn-primary" style="width: 100%;">
-                                <i class="fas fa-paper-plane"></i> Send Message (mailto)
+                                <i class="fas fa-paper-plane"></i> Send Message
                             </button>
                         </form>
                     </div>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- Certificate Inspection Modal -->
+    <!-- Certificate PDF Modal -->
     <div class="modal-overlay" id="cert-modal">
         <div class="modal-container">
             <div class="modal-header">
                 <div>
-                    <div class="modal-title" id="modal-cert-title">Certificate Inspection</div>
-                    <div style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);"
-                        id="modal-cert-issuer">Verified Document</div>
+                    <strong id="modal-cert-title">Certificate</strong>
+                    <div id="modal-cert-issuer" style="font-size: 0.8rem; color: var(--text-muted);"></div>
                 </div>
                 <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
                     <i class="fas fa-times"></i>
                 </button>
             </div>
-
             <div class="modal-body">
                 <div class="modal-iframe-container">
                     <iframe id="modal-cert-iframe" src="" title="Certificate Preview"></iframe>
                 </div>
             </div>
-
             <div class="modal-footer">
                 <div>
-                    <span id="modal-cert-score"
-                        style="color: var(--accent); font-family: var(--font-mono); font-weight: 600; margin-right: 12px;"></span>
-                    <span id="modal-cert-code"
-                        style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.85rem;"></span>
+                    <span id="modal-cert-score" style="color: var(--accent-soft); font-weight: 600; margin-right: 12px;"></span>
+                    <span id="modal-cert-code" style="color: var(--text-muted); font-size: 0.85rem;"></span>
                 </div>
-                <div>
-                    <a href="#" id="modal-cert-download" class="btn btn-primary btn-sm" download>
-                        <i class="fas fa-download"></i> Download Document
-                    </a>
-                </div>
+                <a href="#" id="modal-cert-download" class="btn btn-primary btn-sm" download>
+                    <i class="fas fa-download"></i> Download PDF
+                </a>
             </div>
         </div>
     </div>
 
-    <!-- Toast Notification Container -->
     <div class="toast-container" id="toast-container"></div>
 
-    <!-- Back to Top Button -->
     <button class="back-to-top" id="back-to-top" title="Back to top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <!-- Footer -->
     <footer>
         <div class="container footer-container">
-            <div class="footer-status-line">
-                <span class="footer-pill">BRANCH: <span>main</span></span>
-                <span class="footer-pill">STATUS: <span>200 OK</span></span>
-                <span class="footer-pill">SYSTEM: <span>v2.0-developer-monochrome</span></span>
-            </div>
-            <div>
-                &copy; 2026 Udhayakrishna D. Designed with <span class="text-accent">&lt;/&gt;</span> for the future.
+            <div>&copy; 2026 Udhayakrishna D. Built with clean code.</div>
+            <div class="hero-socials">
+                <a href="https://github.com/udhai-gh" target="_blank" class="social-pill"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/udhaya084" target="_blank" class="social-pill"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
             </div>
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script src="js/main.js"></script>
     <script src="js/terminal.js"></script>
 </body>
