@@ -181,13 +181,13 @@ body {
 }
 
 section {
-    padding: 96px 0;
+    padding: 56px 0;
     position: relative;
     z-index: 1;
 }
 
 .section-header {
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
 }
 
 .section-eyebrow {
@@ -435,9 +435,9 @@ section {
 
 /* --- Hero Section --- */
 #hero {
-    min-height: 100vh;
-    padding-top: 120px;
-    padding-bottom: 72px;
+    min-height: auto;
+    padding-top: 108px;
+    padding-bottom: 52px;
     display: flex;
     align-items: center;
 }
@@ -1366,7 +1366,7 @@ footer {
 }
 
 @media (max-width: 600px) {
-    section { padding: 72px 0; }
+    section { padding: 44px 0; }
     .about-meta-grid { grid-template-columns: 1fr; }
     .modal-iframe-container { height: 320px; }
 }
