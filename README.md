@@ -28,7 +28,7 @@
   - [LeetCode (@udhaya_084)](https://leetcode.com/u/udhaya_084/)
   - [CodeChef (@udhaya_084)](https://www.codechef.com/users/udhaya_084)
   - [GeeksforGeeks (@udhaya084)](https://www.geeksforgeeks.org/profile/udhaya084)
-  - [GitHub (@udhaya084)](https://github.com/udhaya084)
+  - [GitHub (@udhai-gh)](https://github.com/udhai-gh)
   - [LinkedIn (@udhayakrishna-d-9b0a04373)](https://www.linkedin.com/in/udhayakrishna-d-9b0a04373)
 - **⚡ Direct Connect Actions**:
   - 1-Click WhatsApp Direct Chat button (`+91 9361764338`)
@@ -62,8 +62,8 @@ Because this portfolio is built using pure modern HTML5, CSS3 variables, and Van
 
 1. Clone or open the repository:
    ```bash
-   git clone https://github.com/udhaya084/Udhaya.git
-   cd Udhaya
+   git clone https://github.com/udhai-gh/UDHAYA-PORTFOLIO.git
+   cd UDHAYA-PORTFOLIO
    ```
 2. Open `index.html` directly in any web browser, or launch with Python:
    ```bash
@@ -87,7 +87,7 @@ Because this portfolio is built using pure modern HTML5, CSS3 variables, and Van
    - Select Branch: `main` and Folder: `/ (root)`.
    - Click **Save**.
 3. Your portfolio will be live at:
-   `https://udhaya084.github.io/Udhaya/`
+   `https://udhai-gh.github.io/UDHAYA-PORTFOLIO/`
 
 ---
 

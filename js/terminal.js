@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="terminal-output-line">Email:     <a href="mailto:717825f255@kce.ac.in" style="color:var(--accent);">717825f255@kce.ac.in</a></div>
 <div class="terminal-output-line">Mobile:    +91-9361764338</div>
 <div class="terminal-output-line">WhatsApp:  <a href="https://wa.me/919361764338" target="_blank" style="color:#25d366;">https://wa.me/919361764338</a></div>
-<div class="terminal-output-line">GitHub:    <a href="https://github.com/udhaya084" target="_blank" style="color:var(--accent);">https://github.com/udhaya084</a></div>
+<div class="terminal-output-line">GitHub:    <a href="https://github.com/udhai-gh" target="_blank" style="color:var(--accent);">https://github.com/udhai-gh</a></div>
 <div class="terminal-output-line">LinkedIn:  <a href="https://www.linkedin.com/in/udhayakrishna-d-9b0a04373" target="_blank" style="color:var(--accent);">udhayakrishna-d-9b0a04373</a></div>
 <div class="terminal-output-line">LeetCode:  <a href="https://leetcode.com/u/udhaya_084/" target="_blank" style="color:var(--accent);">udhaya_084</a></div>
 `
