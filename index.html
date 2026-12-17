@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="cyan">
+<html lang="en" data-theme="cyan" data-mode="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -56,6 +56,11 @@
             </ul>
 
             <div class="nav-actions">
+                <!-- Light / Dark Mode Toggle -->
+                <button class="mode-toggle-btn" id="mode-toggle-btn" title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">
+                    <i class="fas fa-sun" id="mode-toggle-icon"></i>
+                </button>
+
                 <!-- Theme Switcher -->
                 <div class="theme-switcher">
                     <button class="theme-btn" id="theme-toggle-btn" title="Change Theme Accent">
@@ -81,7 +86,7 @@
                 </div>
 
                 <!-- Resume Link -->
-                <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline btn-sm" style="display: none; @media(min-width: 768px){display:inline-flex;}">
+                <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline btn-sm nav-resume-btn">
                     <i class="fas fa-file-alt"></i> Resume ↗
                 </a>
 
@@ -111,50 +116,42 @@
                             guest@udhaya-box:~$ <span>./introduce_self.sh</span>
                         </div>
 
-<<<<<<< HEAD
                         <h1 class="hero-title">
-                            Udhayakrishna <span class="text-accent">D.</span>
+                            Udhayakrishna <span class="text-accent">D</span>
                         </h1>
-=======
-        <div class="about-content">
-            <!-- Left Card: Bio -->
-            <div class="about-text glass-card reveal" style="transition-delay: 0.1s;">
-                <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 1.5rem; color: var(--secondary-color);">
-                    <i class="fas fa-user-graduate"></i> IT Student
-                </h3>
-                <p>Hello! I am a dedicated 2nd-year student currently pursuing my degree in Information Technology at
-                    Karpagam College of Engineering. I have a strong
-                    foundation in frontend development and love creating intuitive, dynamic user experiences.</p>
-                <p>My academic journey has equipped me with a solid understanding of software engineering principles,
-                    algorithms, and web technologies. I am passionate about learning and evolving to create elegant solutions.</p>
-            </div>
->>>>>>> a0c434e124430124610ce7c71808f3839f82daa1
+
+                        <p class="hero-subtitle-role">
+                            B.Tech Information Technology Student | Aspiring Software Developer
+                        </p>
+
+                        <h2 class="hero-headline">
+                            &ldquo;Building Practical Solutions Through Code, Creativity, and Problem Solving.&rdquo;
+                        </h2>
 
                         <div class="hero-typing-wrap">
                             <span class="typing-prefix">&gt;</span>
-                            <span id="hero-typing-text">Information Technology Undergrad</span>
+                            <span id="hero-typing-text">B.Tech Information Technology Student</span>
                             <span class="typing-cursor">_</span>
                         </div>
 
                         <p class="hero-desc">
-                            1st-Year Information Technology student at <strong>Karpagam College of Engineering</strong>.
-                            Focused on low-level problem solving with C/C++, core computer science fundamentals, and
-                            crafting clean, modern web interfaces.
+                            Passionate Information Technology undergraduate at <strong>Karpagam College of Engineering</strong>
+                            with a strong interest in Software Development, Data Structures &amp; Algorithms, and Full Stack
+                            Web Development. Focused on writing clean code and building practical, real-world applications.
                         </p>
 
                         <div class="hero-actions">
-                            <a href="#contact" class="btn btn-primary">
-                                <i class="fas fa-terminal"></i> ./contact.sh
-                            </a>
-                            <a href="#projects" class="btn btn-outline">
+                            <a href="#projects" class="btn btn-primary">
                                 <i class="fas fa-code-branch"></i> View Projects
                             </a>
-                            <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline">
-                                <i class="fas fa-external-link-alt"></i> Resume PDF
+                            <a href="udhaya resume.pdf" download="Udhayakrishna_Resume.pdf" class="btn btn-outline">
+                                <i class="fas fa-download"></i> Download Resume
                             </a>
-                            <a href="udhaya resume.pdf" download="Udhayakrishna_Resume.pdf" class="btn btn-outline"
-                                title="Download PDF Resume">
-                                <i class="fas fa-download"></i>
+                            <a href="udhaya resume.pdf" target="_blank" class="btn btn-outline" title="Preview Resume PDF">
+                                <i class="fas fa-external-link-alt"></i> Preview
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <i class="fas fa-terminal"></i> Contact
                             </a>
                         </div>
 
@@ -210,7 +207,7 @@
                                     </div>
                                     <div class="spec-line">
                                         <span class="spec-key">DEGREE</span>
-                                        <span class="spec-val">B.Tech / B.E. IT (2025–2029)</span>
+                                        <span class="spec-val">B.Tech IT (2025–2029)</span>
                                     </div>
                                     <div class="spec-line">
                                         <span class="spec-key">INSTITUTION</span>
@@ -247,7 +244,7 @@
 
                 <div class="about-grid">
                     <!-- Neofetch Card -->
-                    <div class="neofetch-card">
+                    <div class="neofetch-card reveal">
                         <div class="neofetch-header">
                             <i class="fas fa-terminal text-accent"></i>
                             <span class="neofetch-user">udhaya@kce-workstation</span>
@@ -259,7 +256,7 @@
                             </div>
                             <div class="neofetch-row">
                                 <span class="neofetch-label">Degree:</span>
-                                <span class="neofetch-value">B.E. Information Technology (1st Year)</span>
+                                <span class="neofetch-value">B.Tech Information Technology</span>
                             </div>
                             <div class="neofetch-row">
                                 <span class="neofetch-label">Affiliation:</span>
@@ -279,27 +276,31 @@
                             </div>
                             <div class="neofetch-row">
                                 <span class="neofetch-label">Primary Stack:</span>
-                                <span class="neofetch-value">C, C++, HTML5, CSS3, JavaScript</span>
+                                <span class="neofetch-value">C, C++, Java, Python, React.js, SQL</span>
                             </div>
                             <div class="neofetch-row">
-                                <span class="neofetch-label">Interests:</span>
-                                <span class="neofetch-value">Data Structures, Algorithms, UI/UX, Web Dev</span>
+                                <span class="neofetch-label">Focus Areas:</span>
+                                <span class="neofetch-value">DSA, Full Stack Development, Real-World Apps</span>
                             </div>
                         </div>
                     </div>
 
                     <!-- Bio & Quick Stats Card -->
-                    <div class="about-bio-card">
+                    <div class="about-bio-card reveal">
                         <div class="about-bio-text">
                             <p>
-                                Welcome! I am an enthusiastic Information Technology student who thrives on understanding
-                                how software works from first principles. I am fascinated by both low-level algorithmic
-                                logic in C/C++ and intuitive, responsive frontend interfaces.
+                                I am a B.Tech Information Technology student at Karpagam College of Engineering with a
+                                strong passion for software development and building practical, real-world applications.
                             </p>
                             <p>
-                                I actively challenge myself with competitive programming questions across LeetCode,
-                                CodeChef, and GeeksforGeeks, while expanding my practical development abilities through
-                                web projects.
+                                My core interests lie in Data Structures and Algorithms, Full Stack Development, and
+                                designing clean, user-friendly web experiences. I enjoy breaking down complex problems
+                                into efficient code and regularly practice algorithmic challenges on LeetCode, CodeChef,
+                                and GeeksforGeeks.
+                            </p>
+                            <p>
+                                Committed to continuous learning, I strive to strengthen my engineering fundamentals
+                                while exploring modern frontend and backend technologies to create reliable software.
                             </p>
                         </div>
 
@@ -332,7 +333,7 @@
                         <div class="timeline-item">
                             <div class="timeline-dot"></div>
                             <span class="timeline-period">2025 — 2029 [Current]</span>
-                            <h4 class="timeline-degree">Bachelor of Engineering – Information Technology</h4>
+                            <h4 class="timeline-degree">B.Tech – Information Technology</h4>
                             <p class="timeline-institution">
                                 Karpagam College of Engineering, Coimbatore, Tamil Nadu
                             </p>
@@ -372,62 +373,70 @@
                 </p>
 
                 <div class="skills-grid">
-                    <!-- Core Programming -->
-                    <div class="skill-card">
+                    <!-- Programming Languages -->
+                    <div class="skill-card reveal">
                         <div class="skill-card-header">
                             <div class="skill-card-icon"><i class="fas fa-code"></i></div>
-                            <h3 class="skill-card-title">Core Languages</h3>
+                            <h3 class="skill-card-title">Programming Languages</h3>
                         </div>
                         <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-terminal"></i> C Language <span
-                                    class="skill-level-badge">Advanced</span></span>
-                            <span class="skill-tag"><i class="fas fa-code"></i> C++ <span
-                                    class="skill-level-badge">Core Logics</span></span>
-                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript <span
-                                    class="skill-level-badge">ES6+</span></span>
+                            <span class="skill-tag"><i class="fas fa-terminal"></i> C</span>
+                            <span class="skill-tag"><i class="fas fa-code"></i> C++</span>
+                            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
                         </div>
                     </div>
 
-                    <!-- Web Development -->
-                    <div class="skill-card">
+                    <!-- Frontend -->
+                    <div class="skill-card reveal">
                         <div class="skill-card-header">
                             <div class="skill-card-icon"><i class="fas fa-laptop-code"></i></div>
-                            <h3 class="skill-card-title">Web Technologies</h3>
+                            <h3 class="skill-card-title">Frontend</h3>
                         </div>
                         <div class="skill-tags">
-                            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5 Semantic</span>
-                            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3 &amp; Flexbox</span>
-                            <span class="skill-tag"><i class="fas fa-layer-group"></i> Glassmorphism</span>
-                            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Layouts</span>
+                            <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
+                            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
                         </div>
                     </div>
 
-                    <!-- Core Computer Science -->
-                    <div class="skill-card">
+                    <!-- Backend -->
+                    <div class="skill-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon"><i class="fas fa-server"></i></div>
+                            <h3 class="skill-card-title">Backend</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="skill-tag"><i class="fas fa-flask"></i> Flask</span>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="skill-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon"><i class="fas fa-database"></i></div>
+                            <h3 class="skill-card-title">Database</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+                            <span class="skill-tag"><i class="fas fa-table"></i> SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Core CS & Tools -->
+                    <div class="skill-card reveal">
                         <div class="skill-card-header">
                             <div class="skill-card-icon"><i class="fas fa-cubes"></i></div>
-                            <h3 class="skill-card-title">Computer Science Core</h3>
+                            <h3 class="skill-card-title">Core CS &amp; Tools</h3>
                         </div>
                         <div class="skill-tags">
                             <span class="skill-tag"><i class="fas fa-sitemap"></i> Data Structures</span>
                             <span class="skill-tag"><i class="fas fa-project-diagram"></i> Algorithms</span>
-                            <span class="skill-tag"><i class="fas fa-memory"></i> Memory Management</span>
                             <span class="skill-tag"><i class="fas fa-cogs"></i> OOP Principles</span>
-                        </div>
-                    </div>
-
-                    <!-- Tooling & Workflow -->
-                    <div class="skill-card">
-                        <div class="skill-card-header">
-                            <div class="skill-card-icon"><i class="fas fa-tools"></i></div>
-                            <h3 class="skill-card-title">Tooling &amp; Workflow</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-code"></i> VS Code</span>
-                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
-                            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
-                            <span class="skill-tag"><i class="fas fa-terminal"></i> Bash / Terminal</span>
-                            <span class="skill-tag"><i class="fas fa-microchip"></i> GCC / G++</span>
+                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+                            <span class="skill-tag"><i class="fas fa-terminal"></i> VS Code</span>
                         </div>
                     </div>
                 </div>

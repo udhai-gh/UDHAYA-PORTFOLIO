@@ -44,7 +44,33 @@ window.setThemeAccent = function(themeName) {
 const savedTheme = localStorage.getItem('udhaya-portfolio-theme') || DEFAULT_THEME;
 window.setThemeAccent(savedTheme);
 
+// 1b. Light / Dark Mode Management
+const DEFAULT_MODE = 'dark';
+
+window.setColorMode = function(mode) {
+    const validMode = mode === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-mode', validMode);
+    localStorage.setItem('udhaya-portfolio-mode', validMode);
+
+    const modeIcon = document.getElementById('mode-toggle-icon');
+    if (modeIcon) {
+        modeIcon.className = validMode === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+    }
+};
+
+const savedMode = localStorage.getItem('udhaya-portfolio-mode') || DEFAULT_MODE;
+window.setColorMode(savedMode);
+
 document.addEventListener('DOMContentLoaded', () => {
+    const modeToggleBtn = document.getElementById('mode-toggle-btn');
+    if (modeToggleBtn) {
+        modeToggleBtn.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-mode') || 'dark';
+            const next = current === 'dark' ? 'light' : 'dark';
+            window.setColorMode(next);
+            showToast(`Switched to ${next.toUpperCase()} mode`, next === 'light' ? 'fa-sun' : 'fa-moon');
+        });
+    }
     // Dropdown toggle
     const themeBtn = document.getElementById('theme-toggle-btn');
     const themeDropdown = document.getElementById('theme-dropdown');
@@ -75,9 +101,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const heroTyping = document.getElementById('hero-typing-text');
     if (heroTyping) {
         const phrases = [
-            "Information Technology Undergrad",
-            "C / C++ Developer & Problem Solver",
-            "Modern Frontend Web Enthusiast",
+            "B.Tech Information Technology Student",
+            "Aspiring Software Developer",
+            "DSA & Full Stack Enthusiast",
             "Karpagam College of Engineering"
         ];
         let pIndex = 0;
@@ -304,5 +330,24 @@ document.addEventListener('DOMContentLoaded', () => {
             showToast('Opening your email client to send message...', 'fa-paper-plane');
             window.location.href = `mailto:717825f255@kce.ac.in?subject=${subject}&body=${body}`;
         });
+    }
+
+    // 9. Smooth Scroll Reveal Observer
+    const revealEls = document.querySelectorAll('.reveal');
+    if (revealEls.length > 0) {
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealEls.forEach(el => observer.observe(el));
+        } else {
+            revealEls.forEach(el => el.classList.add('visible'));
+        }
     }
 });

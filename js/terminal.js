@@ -47,11 +47,11 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Inspect technical stack',
             exec: () => `
 <div class="terminal-output-line info">[TECHNICAL STACK INVENTORY]</div>
-<div class="terminal-output-line"><span class="text-accent">&gt; Core Languages:</span>   C (Advanced/Deep Foundations), C++ (OOPs & STL), JavaScript (ES6+)</div>
-<div class="terminal-output-line"><span class="text-accent">&gt; Web Engineering:</span>  HTML5, CSS3, Modern Responsive Layouts, Flexbox/Grid, DOM Manipulation</div>
-<div class="terminal-output-line"><span class="text-accent">&gt; Core CS:</span>          Data Structures, Searching & Sorting Algorithms, Time Complexity Analysis</div>
-<div class="terminal-output-line"><span class="text-accent">&gt; Tooling:</span>          Visual Studio Code, Git, GitHub, Linux Shell/Terminal</div>
-<div class="terminal-output-line"><span class="text-accent">&gt; Competitive:</span>      LeetCode, CodeChef, GeeksforGeeks</div>
+<div class="terminal-output-line"><span class="text-accent">&gt; Languages:</span>  C, C++, Java, JavaScript</div>
+<div class="terminal-output-line"><span class="text-accent">&gt; Frontend:</span>   HTML, CSS, JavaScript, React.js</div>
+<div class="terminal-output-line"><span class="text-accent">&gt; Backend:</span>    Python, Flask</div>
+<div class="terminal-output-line"><span class="text-accent">&gt; Database:</span>   MySQL, SQL</div>
+<div class="terminal-output-line"><span class="text-accent">&gt; Core & Tools:</span> Data Structures, Algorithms, OOP, Git & GitHub, VS Code</div>
 `
         },
         projects: {
