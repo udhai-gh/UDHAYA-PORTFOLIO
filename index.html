@@ -18,10 +18,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 
 <body>
@@ -154,25 +154,20 @@
                 <div class="about-grid">
                     <div class="card about-card reveal">
                         <p>
-                            I am a B.Tech Information Technology student at <strong>Karpagam College of Engineering</strong>
-                            (Expected Graduation: 2029, CGPA: 8.13) with a strong foundation in programming, Data
-                            Structures and Algorithms, and database management.
+                            I am a B.Tech Information Technology undergraduate at <strong>Karpagam College of Engineering</strong>
+                            (Expected 2029, CGPA: 8.13) with a strong foundation in programming, Data Structures and
+                            Algorithms, and database management.
                         </p>
                         <p>
-                            My primary interest lies in Software Development and Full Stack Engineering—turning ideas
-                            into practical, real-world applications using React.js, Python/Flask, Java, Node.js, and
-                            relational databases like MySQL.
-                        </p>
-                        <p>
-                            Beyond academics, I actively sharpen my problem-solving skills through competitive
-                            programming (1,945+ problems solved across CodeChef, LeetCode, and GeeksforGeeks),
-                            hackathons like Smart India Hackathon and HackSpark, and applied machine learning research.
+                            I focus on Full Stack Development—building practical applications with React.js, Python/Flask,
+                            Node.js, Java, and MySQL—while sharpening my problem-solving skills across 1,945+ competitive
+                            programming challenges, national hackathons, and machine learning research.
                         </p>
 
                         <div class="about-meta-grid">
                             <div class="meta-item">
-                                <span>Location</span>
-                                <strong>Attur, Salem / Coimbatore, TN</strong>
+                                <span>Focus</span>
+                                <strong>Full Stack &amp; DSA</strong>
                             </div>
                             <div class="meta-item">
                                 <span>Email</span>
@@ -304,56 +299,99 @@
                 <div class="projects-grid">
                     <!-- Project 1: Fastavel -->
                     <article class="card project-card reveal">
-                        <div class="project-top">
-                            <span class="project-status live">Live &amp; Open Source</span>
-                            <i class="fas fa-qrcode" style="color: var(--accent-soft);"></i>
+                        <div class="project-preview">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span>fastavel.meal-system</span>
+                            </div>
+                            <div class="preview-mockup">
+                                <div>
+                                    <div class="preview-mockup-title">Time-Based QR Meal Pass</div>
+                                    <div class="preview-mockup-sub">Student Meal Tracking · Duplicate Prevention</div>
+                                </div>
+                                <div class="preview-mockup-badge"><i class="fas fa-qrcode"></i></div>
+                            </div>
+                            <div class="preview-stats-row">
+                                <span class="preview-chip">QR Verification</span>
+                                <span class="preview-chip">Veg / Non-Veg Split</span>
+                                <span class="preview-chip">Waste Reduction</span>
+                            </div>
                         </div>
-                        <h3 class="project-title">Fastavel Meal Management System</h3>
-                        <p class="project-desc">
-                            Hostel meal management application using time-based QR codes for controlled food distribution,
-                            student-wise meal tracking to prevent duplicate collection, and Veg/Non-Veg categorization to
-                            reduce wastage.
-                        </p>
-                        <div class="project-tech">
-                            <span>React.js</span>
-                            <span>Node.js</span>
-                            <span>MySQL</span>
-                            <span>JavaScript</span>
-                            <span>QR Scanner</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i> GitHub ↗
-                            </a>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-status live">Live &amp; Open Source</span>
+                            </div>
+                            <h3 class="project-title">Fastavel Meal Management System</h3>
+                            <p class="project-desc">
+                                Developed a hostel meal management application using time-based QR codes for controlled
+                                food distribution. Implemented student-wise meal tracking to prevent duplicate collection,
+                                along with Veg/Non-Veg categorization and distribution monitoring to reduce food scarcity
+                                and wastage.
+                            </p>
+                            <div class="project-tech">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                                <span>Camera QR Scanner</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/udhai-gh/FASTAVEL-MEAL-MANAGEMENT" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i> GitHub Repository ↗
+                                </a>
+                            </div>
                         </div>
                     </article>
 
                     <!-- Project 2: Food Bridge -->
                     <article class="card project-card reveal">
-                        <div class="project-top">
-                            <span class="project-status live">Live &amp; Open Source</span>
-                            <i class="fas fa-hand-holding-heart" style="color: var(--accent-soft);"></i>
+                        <div class="project-preview">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span>food-bridge-sage.vercel.app</span>
+                            </div>
+                            <div class="preview-mockup">
+                                <div>
+                                    <div class="preview-mockup-title">Surplus Food Rescue Network</div>
+                                    <div class="preview-mockup-sub">Donors ↔ Receivers · Live Map &amp; Urgent Requests</div>
+                                </div>
+                                <div class="preview-mockup-badge"><i class="fas fa-hand-holding-heart"></i></div>
+                            </div>
+                            <div class="preview-stats-row">
+                                <span class="preview-chip">OpenStreetMap + Leaflet</span>
+                                <span class="preview-chip">JWT Auth</span>
+                                <span class="preview-chip">Flask + MySQL</span>
+                            </div>
                         </div>
-                        <h3 class="project-title">Food Bridge</h3>
-                        <p class="project-desc">
-                            Food donation platform connecting donors (hotels and mess facilities) with receivers to reduce
-                            food waste. Supports posting surplus food availability and urgent food requests with interactive
-                            mapping and JWT authentication.
-                        </p>
-                        <div class="project-tech">
-                            <span>React.js</span>
-                            <span>Vite</span>
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>SQLAlchemy</span>
-                            <span>MySQL</span>
-                            <span>Leaflet.js</span>
-                            <span>JWT</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/udhai-gh" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i> GitHub ↗
-                            </a>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-status live">Live &amp; Open Source</span>
+                            </div>
+                            <h3 class="project-title">Food Bridge</h3>
+                            <p class="project-desc">
+                                Connects food donors, such as hotels and mess facilities, with receivers through a food
+                                donation platform to reduce food waste. Enables donors to post surplus food availability
+                                and receivers to request food, including for urgent needs, with geolocation mapping.
+                            </p>
+                            <div class="project-tech">
+                                <span>React.js</span>
+                                <span>Vite</span>
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>SQLAlchemy</span>
+                                <span>MySQL</span>
+                                <span>OpenStreetMap</span>
+                                <span>Leaflet.js</span>
+                                <span>JWT</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/udhai-gh/FoodBridge_Final_Deployment" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i> GitHub Repository ↗
+                                </a>
+                                <a href="https://food-bridge-sage.vercel.app" target="_blank" class="project-link">
+                                    <i class="fas fa-arrow-up-right-from-square"></i> Live Demo ↗
+                                </a>
+                            </div>
                         </div>
                     </article>
                 </div>
@@ -496,11 +534,17 @@
                         <div>
                             <div class="cert-issuer">MongoDB (2026) · 5 Certifications</div>
                             <h3 class="cert-title">MongoDB, Vector Search &amp; AI Agents</h3>
-                            <p class="cert-desc">MongoDB Basics, Building RAG Apps, AI-Powered Vector Search, AI Agents, and Resilient AI Strategy.</p>
+                            <ul class="cert-list">
+                                <li>MongoDB Basics for Students</li>
+                                <li>Building RAG Apps Using MongoDB</li>
+                                <li>Building AI-Powered Search with MongoDB Vector Search</li>
+                                <li>Building AI Agents with MongoDB</li>
+                                <li>AI and Innovation: How MongoDB Enables a Resilient AI Strategy</li>
+                            </ul>
                         </div>
                         <div class="cert-actions">
                             <button class="btn btn-primary btn-sm"
-                                onclick="openCertificate('MongoDB Certifications (5 Courses)', 'MongoDB.F255.pdf', 'MongoDB University · 2026', '5 Certificates', 'F255')">
+                                onclick="openCertificate('MongoDB Certifications (5 Courses)', 'MongoDB.F255.pdf', 'MongoDB · 2026', '5 Certificates', 'F255')">
                                 <i class="fas fa-eye"></i> Preview PDF
                             </button>
                             <a href="MongoDB.F255.pdf" download="Udhayakrishna_MongoDB_Certificates.pdf" class="btn btn-outline btn-sm">
@@ -513,15 +557,25 @@
                         <div>
                             <div class="cert-issuer">CodeChef · 20+ Certificates</div>
                             <h3 class="cert-title">DSA, Learn SQL &amp; Learn Java</h3>
-                            <p class="cert-desc">20+ Data Structures &amp; Algorithms learning certificates along with SQL and Java tracks.</p>
+                            <ul class="cert-list">
+                                <li>20+ Data Structures &amp; Algorithms Learning Certificates</li>
+                                <li>Learn SQL</li>
+                                <li>Learn Java</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="card cert-card reveal">
                         <div>
                             <div class="cert-issuer">LinkedIn Learning · 5 Courses</div>
-                            <h3 class="cert-title">Java, Python DSA &amp; Relational Databases</h3>
-                            <p class="cert-desc">Relational Databases Essential Training, Database Design Fundamentals, Java DSA, and Python DSA.</p>
+                            <h3 class="cert-title">Databases, Java &amp; Python DSA</h3>
+                            <ul class="cert-list">
+                                <li>Relational Databases Essential Training</li>
+                                <li>Hands-On Introduction: Java</li>
+                                <li>Java: Data Structures</li>
+                                <li>Database Design Fundamentals</li>
+                                <li>Python Data Structures and Algorithms</li>
+                            </ul>
                         </div>
                     </div>
 
@@ -562,51 +616,45 @@
                             <div class="contact-tile-left">
                                 <div class="contact-icon"><i class="fas fa-envelope"></i></div>
                                 <div>
-                                    <h4>Email</h4>
+                                    <h4>Professional Email</h4>
                                     <p>udhayadurai.0804@gmail.com</p>
                                 </div>
                             </div>
-                            <button class="btn btn-outline btn-sm"
-                                onclick="copyText('udhayadurai.0804@gmail.com', 'Email')">
-                                <i class="fas fa-copy"></i> Copy
-                            </button>
+                            <div style="display: flex; gap: 0.5rem;">
+                                <button class="btn btn-outline btn-sm"
+                                    onclick="copyText('udhayadurai.0804@gmail.com', 'Email')">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <a href="mailto:udhayadurai.0804@gmail.com" class="btn btn-primary btn-sm">
+                                    Email ↗
+                                </a>
+                            </div>
                         </div>
 
                         <div class="card contact-tile reveal">
                             <div class="contact-tile-left">
-                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
                                 <div>
-                                    <h4>Phone</h4>
-                                    <p>+91 9361764338</p>
+                                    <h4>LinkedIn</h4>
+                                    <p>linkedin.com/in/udhaya084</p>
                                 </div>
                             </div>
-                            <button class="btn btn-outline btn-sm" onclick="copyText('+919361764338', 'Phone')">
-                                <i class="fas fa-copy"></i> Copy
-                            </button>
-                        </div>
-
-                        <div class="card contact-tile reveal">
-                            <div class="contact-tile-left">
-                                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-                                <div>
-                                    <h4>WhatsApp</h4>
-                                    <p>Direct Chat</p>
-                                </div>
-                            </div>
-                            <a href="https://wa.me/919361764338?text=Hello%20Udhayakrishna,%20I%20visited%20your%20portfolio!"
-                                target="_blank" class="btn btn-primary btn-sm">
-                                Message
+                            <a href="https://www.linkedin.com/in/udhaya084" target="_blank" class="btn btn-outline btn-sm">
+                                Connect ↗
                             </a>
                         </div>
 
                         <div class="card contact-tile reveal">
                             <div class="contact-tile-left">
-                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-icon"><i class="fab fa-github"></i></div>
                                 <div>
-                                    <h4>Location</h4>
-                                    <p>Attur, Salem / Coimbatore, Tamil Nadu</p>
+                                    <h4>GitHub</h4>
+                                    <p>github.com/udhai-gh</p>
                                 </div>
                             </div>
+                            <a href="https://github.com/udhai-gh" target="_blank" class="btn btn-outline btn-sm">
+                                Profile ↗
+                            </a>
                         </div>
                     </div>
 

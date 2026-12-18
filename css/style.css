@@ -3,10 +3,10 @@
    Deep Charcoal & Obsidian Dark Theme · Navy & Subtle Purple Accents
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap');
 
 :root {
-    --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
 
@@ -761,14 +761,129 @@ section {
 /* --- Projects & Research --- */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
 }
 
 .project-card {
-    padding: 1.75rem;
+    padding: 0;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
+}
+
+.project-preview {
+    position: relative;
+    height: 220px;
+    background: linear-gradient(145deg, #0d1222 0%, #141a31 100%);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+[data-mode="light"] .project-preview {
+    background: linear-gradient(145deg, #eef2ff 0%, #e0e7ff 100%);
+}
+
+.preview-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.preview-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.preview-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+[data-mode="light"] .preview-dots span {
+    background: rgba(15, 23, 42, 0.2);
+}
+
+.preview-mockup {
+    background: rgba(7, 8, 13, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    padding: 0.95rem 1.1rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.85rem;
+    align-items: center;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    transition: transform var(--transition);
+}
+
+.project-card:hover .preview-mockup {
+    transform: translateY(-3px);
+}
+
+[data-mode="light"] .preview-mockup {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(15, 23, 42, 0.1);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.preview-mockup-title {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.preview-mockup-sub {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+}
+
+.preview-mockup-badge {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    background: var(--accent-subtle);
+    border: 1px solid var(--border-accent);
+    color: var(--accent-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.preview-stats-row {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.preview-chip {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(139, 92, 246, 0.12);
+    color: var(--accent-soft);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.project-body {
+    padding: 1.6rem 1.75rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .project-top {
@@ -993,6 +1108,28 @@ section {
 .cert-desc {
     font-size: 0.87rem;
     color: var(--text-secondary);
+}
+
+.cert-list {
+    list-style: none;
+    margin-top: 0.55rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.32rem;
+}
+
+.cert-list li {
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    padding-left: 1rem;
+    position: relative;
+}
+
+.cert-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-soft);
 }
 
 .cert-actions {
@@ -1334,6 +1471,7 @@ footer {
 @media (max-width: 960px) {
     .hero-grid,
     .about-grid,
+    .projects-grid,
     .contact-grid,
     .research-card {
         grid-template-columns: 1fr;
