@@ -696,21 +696,35 @@ section {
 }
 
 /* --- Technical Skills --- */
+#skills .section-header {
+    margin-bottom: 1.5rem;
+}
+
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px 24px;
+    align-items: start;
 }
 
 .skill-card {
-    padding: 1.5rem;
+    height: auto;
+    min-height: 0;
+    padding: 20px;
+    align-self: start;
+}
+
+@media (min-width: 601px) {
+    .skills-grid .skill-card:last-child {
+        grid-column: 1 / -1;
+    }
 }
 
 .skill-head {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 1.1rem;
+    margin-bottom: 0.85rem;
 }
 
 .skill-icon {
@@ -1468,6 +1482,12 @@ footer {
 }
 
 /* --- Responsive --- */
+@media (max-width: 1024px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 960px) {
     .hero-grid,
     .about-grid,
@@ -1506,6 +1526,7 @@ footer {
 
 @media (max-width: 600px) {
     section { padding: 44px 0; }
+    .skills-grid { grid-template-columns: 1fr; }
     .about-meta-grid { grid-template-columns: 1fr; }
     .modal-iframe-container { height: 320px; }
 }
