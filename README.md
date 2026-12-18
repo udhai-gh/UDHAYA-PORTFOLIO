@@ -48,7 +48,7 @@ d:/PORTFOLIO/
 ├── js/
 │   ├── main.js              # Theme accent switcher, modal viewer, toast logic
 │   └── terminal.js          # Interactive developer console emulator
-├── UDHAYA PHOTO.jpg         # Profile photograph
+├── UDHAYA PHOTO.jpeg        # Profile photograph
 ├── udhaya resume.pdf        # Official resume PDF
 ├── udhai cer 1.pdf          # IIT Bombay C Certification PDF
 └── udhai cer2.pdf           # C Programming Basics Certification PDF
