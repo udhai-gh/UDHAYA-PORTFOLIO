@@ -73,20 +73,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. Mobile Navigation Drawer
     const navToggle = document.getElementById('nav-toggle');
-    const navMenu = document.getElementById('nav-menu');
+    const sidebar = document.getElementById('main-navbar');
 
-    if (navToggle && navMenu) {
+    if (navToggle && sidebar) {
         navToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
             const icon = navToggle.querySelector('i');
             if (icon) {
-                icon.className = navMenu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+                icon.className = sidebar.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
             }
         });
 
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
+                sidebar.classList.remove('active');
                 const icon = navToggle.querySelector('i');
                 if (icon) icon.className = 'fas fa-bars';
             });
