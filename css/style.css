@@ -1257,13 +1257,16 @@ footer {
 
 /* Split Certificate Card Entries (01 & 02) */
 .cert-card--split {
-    justify-content: flex-start;
-    gap: 0.9rem;
+    justify-content: space-between;
+    gap: 1rem;
 }
 
 .cert-entries {
+    flex: 1;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    gap: 0.35rem;
 }
 
 .cert-entry {
