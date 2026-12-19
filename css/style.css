@@ -1255,6 +1255,88 @@ footer {
     border-top: 1px solid var(--border-subtle);
 }
 
+/* Split Certificate Card Entries (01 & 02) */
+.cert-card--split {
+    justify-content: flex-start;
+    gap: 0.9rem;
+}
+
+.cert-entries {
+    display: flex;
+    flex-direction: column;
+}
+
+.cert-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0.75rem 0;
+}
+
+.cert-entry:first-child {
+    padding-top: 0.25rem;
+}
+
+.cert-entry:last-child {
+    padding-bottom: 0;
+}
+
+.cert-entry + .cert-entry {
+    border-top: 1px solid var(--border-subtle);
+}
+
+.cert-entry-info {
+    min-width: 0;
+}
+
+.cert-entry-head {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 2px;
+}
+
+.cert-num {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--accent-soft);
+    background: var(--accent-subtle);
+    border: 1px solid var(--border-accent);
+    padding: 1px 6px;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.cert-entry-title {
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.3;
+}
+
+.cert-entry-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.cert-entry-btn {
+    flex-shrink: 0;
+    padding: 0.42rem 0.78rem;
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .cert-entry {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
 .cert-list {
     list-style: none;
     margin-top: 0.55rem;
